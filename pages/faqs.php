@@ -16,6 +16,15 @@ $half = (int) ceil(count($FAQS) / 2);
       <?php faq_list(array_slice($FAQS, $half)); ?>
     </div>
     <p class="faq-empty" id="faqEmpty" hidden>No questions match your search.</p>
+    <div class="prose">
+      <h2 class="post-h">Official sources</h2>
+      <ul>
+        <li><a href="https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2" target="_blank" rel="noopener">USCIS Policy Manual: extraordinary ability</a></li>
+        <li><a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html" target="_blank" rel="noopener">U.S. Department of State: Visa Bulletin</a></li>
+        <li><a href="https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin" target="_blank" rel="noopener">USCIS: which filing chart to use</a></li>
+        <li><a href="https://www.uscis.gov/forms/all-forms/how-do-i-request-premium-processing" target="_blank" rel="noopener">USCIS: premium processing</a></li>
+      </ul>
+    </div>
   </div>
 </section>
 <?php cta_band(); ?>

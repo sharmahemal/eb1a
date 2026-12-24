@@ -18,7 +18,8 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
         <span class="tag"><?= e($pr['category']) ?></span>
       </div>
       <img class="post-hero-img" src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" <?= img_size($pr['image']) ?>>
-      <div class="prose"><?= $pr['content'] ?></div>
+      <?php // Articles that only use H3 get H2 tags (styled as before) so levels do not skip. ?>
+      <div class="prose"><?= str_contains($pr['content'], '<h2') ? $pr['content'] : str_replace(['<h3>', '</h3>'], ['<h2 class="sub">', '</h2>'], $pr['content']) ?></div>
       <div class="post-cta">
         <div>
           <strong>Want to see how these changes affect your case?</strong>
@@ -33,7 +34,7 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
         <h3>More News</h3>
         <?php foreach (array_slice($others, 0, 4) as $o): ?>
           <a class="side-post" href="<?= news_url($o) ?>">
-            <img src="<?= img($o['image']) ?>" alt="<?= e($o['title']) ?>" loading="lazy">
+            <img src="<?= img($o['image']) ?>" <?= img_size($o['image']) ?> alt="<?= e($o['title']) ?>" loading="lazy">
             <span><?= e($o['title']) ?><small><?= e($o['date']) ?></small></span>
           </a>
         <?php endforeach; ?>

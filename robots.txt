@@ -1,15 +1,5 @@
-# Search and AI answer crawlers (keep allowed)
-User-agent: Googlebot
-User-agent: Bingbot
-User-agent: OAI-SearchBot
-User-agent: ChatGPT-User
-User-agent: PerplexityBot
-User-agent: Perplexity-User
-User-agent: Claude-SearchBot
-User-agent: Claude-User
-User-agent: Applebot
+# Every rule sits in one group, so the Disallow lines apply to all crawlers.
 User-agent: *
-Allow: /
 Disallow: /data/
 Disallow: /includes/
 Disallow: /pages/

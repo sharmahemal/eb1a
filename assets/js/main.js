@@ -47,8 +47,14 @@
     var slides = hero.querySelectorAll('.hero-slide');
     var dots = hero.querySelectorAll('[data-go]');
     var idx = 0, timer;
+    // Banner pictures after the first load shortly before they are shown.
+    var loadBg = function (s) {
+      if (s.dataset.bg) { s.style.setProperty('--hero-bg', "url('" + s.dataset.bg + "')"); s.removeAttribute('data-bg'); }
+    };
+    setTimeout(function () { loadBg(slides[1 % slides.length]); }, 3000);
     var go = function (n) {
       idx = (n + slides.length) % slides.length;
+      loadBg(slides[idx]); loadBg(slides[(idx + 1) % slides.length]);
       slides.forEach(function (s, i) { s.classList.toggle('is-active', i === idx); });
       dots.forEach(function (d, i) { d.classList.toggle('is-active', i === idx); });
       restart();

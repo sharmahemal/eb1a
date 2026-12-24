@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eb1a.io/#organization",
+      "name": "EB1A.io",
+      "url": "https://eb1a.io/",
+      "logo": "https://eb1a.io/assets/img/logo.png",
+      "email": "contact@eb1a.io",
+      "telephone": "+1-925-789-8533",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dallas",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/eb1a/",
+        "https://www.instagram.com/eb1a.greencard/",
+        "https://www.facebook.com/profile.php?id=61579544607264"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://eb1a.io/#website",
+      "name": "EB1A.io",
+      "url": "https://eb1a.io/",
+      "publisher": {
+        "@id": "https://eb1a.io/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}

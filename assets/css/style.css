@@ -320,7 +320,8 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
   .policy-links a{padding:.45rem 0}
 }
 .prose h2.post-h{font-size:1.8rem;margin:2rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--border)}
-.prose h3{font-size:1.3rem;margin:2rem 0 .7rem;color:var(--ink)}
+.contact-card h2.card-title{font-size:1.17rem}
+.prose h3,.prose h2.sub{font-size:1.3rem;margin:2rem 0 .7rem;color:var(--ink)}
 .prose ul,.prose ol{padding-left:1.3rem;margin:0 0 1.2em}
 .prose li{margin-bottom:.5rem}
 .prose li::marker{color:var(--teal);font-weight:800}
@@ -452,7 +453,7 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
 .site-footer{background:var(--navy);color:rgba(255,255,255,.72);padding-top:4.5rem;font-size:.96rem}
 .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:3rem}
 .footer-about p{margin-top:1.2rem}
-.site-footer h4{color:#fff;font-size:1.05rem;margin-bottom:1.2rem}
+.site-footer h3{color:#fff;font-size:1.05rem;margin-bottom:1.2rem}
 .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
 .site-footer a{color:rgba(255,255,255,.75)}
 .site-footer a:hover{color:#7fe0d6}

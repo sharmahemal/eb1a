@@ -23,7 +23,7 @@ $pathText = [
 ?>
 <section class="hero" data-hero>
   <?php foreach ($slides as $i => [$bg, $h, $p, $svc]): ?>
-    <div class="hero-slide<?= $i === 0 ? ' is-active' : '' ?>" style="--hero-bg:url('<?= img($bg) ?>')">
+    <div class="hero-slide<?= $i === 0 ? ' is-active' : '' ?>" <?= $i === 0 ? 'style' : 'data-bg' ?>="<?= $i === 0 ? "--hero-bg:url('" . img($bg) . "')" : img($bg) ?>">
       <div class="container hero-content">
         <span class="hero-kicker"><?= e($slides[$i][4] ?? 'EB-1A • EB-2 NIW • O-1A') ?></span>
         <?php if ($i === 0): ?><h1><?= str_replace('O-1A', '<span style="white-space:nowrap">O-1A</span>', e($h)) ?></h1><p class="hero-slogan">Your Talent. Your Future. Global Opportunities.</p><?php else: ?><h2 class="h1"><?= e($h) ?></h2><?php endif; ?>

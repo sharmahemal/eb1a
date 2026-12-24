@@ -4,7 +4,7 @@
   <div class="container footer-grid">
     <div class="footer-about">
       <a class="brand brand-light" href="<?= url('home') ?>">
-        <img src="<?= img('logo.png') ?>" alt="EB1A.io logo" width="52" height="52">
+        <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
         <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
       </a>
       <p>We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
@@ -16,7 +16,7 @@
     </div>
 
     <div>
-      <h4>What We Do</h4>
+      <h3>What We Do</h3>
       <ul>
         <?php foreach ($footerServices as $s): ?>
           <li><a href="<?= service_url($s) ?>"><?= e($s['title']) ?></a></li>
@@ -25,7 +25,7 @@
     </div>
 
     <div>
-      <h4>Company</h4>
+      <h3>Company</h3>
       <ul>
         <li><a href="<?= url('home') ?>">Home</a></li>
         <li><a href="<?= url('about-us') ?>">About Us</a></li>
@@ -38,7 +38,7 @@
     </div>
 
     <div>
-      <h4>Get in Touch</h4>
+      <h3>Get in Touch</h3>
       <ul class="footer-contact">
         <li><?= icon('pin') ?> <?= e(CONTACT_ADDRESS) ?></li>
         <li><?= icon('mail') ?> <a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></li>

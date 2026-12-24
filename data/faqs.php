@@ -34,7 +34,7 @@ return [
   ],
   [
     'q' => 'What is the EB-2 India backlog and why does it matter?',
-    'a' => 'The EB-2 category for Indian nationals has a country-based backlog driven by per-country limits in US immigration law. At current movement rates, the wait time for Indian nationals in EB-2 is measured in decades. EB-2 NIW has the same backlog. This means even if your EB-2 petition is approved, you could wait 20 to 50 plus years before a visa number becomes available and you can actually get your green card. EB-1A has no meaningful backlog for Indian nationals, which is why it is often the more strategic path.',
+    'a' => 'The EB-2 category for Indian nationals has a country-based backlog driven by per-country limits in US immigration law. At current movement rates, the wait time for Indian nationals in EB-2 is measured in decades. EB-2 NIW has the same backlog. This means even if your EB-2 petition is approved, you could wait many years before a visa number becomes available and you can actually get your green card. EB-1 India also has a backlog, but a much shorter one. In the January 2027 Visa Bulletin the EB-1 India Final Action Date is June 1, 2023, against March 1, 2014 for EB-2 India. Check the current Visa Bulletin, because these dates move every month.',
     'tags' => ['eb2-niw'],
   ],
   [
@@ -84,7 +84,7 @@ return [
   ],
   [
     'q' => 'What is the Visa Bulletin and why should I track it?',
-    'a' => 'The Visa Bulletin is a monthly publication from the US Department of State that shows which green card categories have visa numbers available and which have backlogs. For employment-based green cards, it has two charts, Chart A shows Final Action Dates, which is when you can actually receive your green card, and Chart B historically showed when you could file for adjustment of status. As of May 2026, only Chart A applies for employment-based categories. If you are in a backlogged category, your priority date must be current on Chart A before USCIS will approve your green card. Monitor it every month and be ready to act immediately when your date becomes current.',
+    'a' => 'The Visa Bulletin is a monthly publication from the US Department of State that shows which green card categories have visa numbers available and which have backlogs. For employment-based green cards, it has two charts, Chart A shows Final Action Dates, which is when you can actually receive your green card, and Chart B shows Dates for Filing. Each month USCIS announces which chart applicants inside the U.S. may use to file Form I-485. For December 2026 and January 2027 it is Chart B for employment-based cases. If you are in a backlogged category, your priority date must be current on Chart A before USCIS will approve your green card. Monitor it every month and be ready to act immediately when your date becomes current.',
     'tags' => [''],
   ],
   [

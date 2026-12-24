@@ -48,6 +48,20 @@ if (count($related) < 4) {
   </div>
 </section>
 
+<?php $guides = array_filter(array_map(fn($slug) => find_by_slug($POSTS, $slug), (require __DIR__ . '/../data/service-guides.php')[$s['slug']] ?? [])); ?>
+<?php if ($guides): ?>
+<section class="section">
+  <div class="container">
+    <?php section_head('Guides', 'Read [Before You Start]', 'Articles from our blog on this path.'); ?>
+    <div class="prose">
+      <ul>
+        <?php foreach ($guides as $g): ?><li><a href="<?= post_url($g) ?>"><?= e($g['title']) ?></a></li><?php endforeach; ?>
+      </ul>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+
 <?php if ($related): ?>
 <section class="section">
   <div class="container faq-split">

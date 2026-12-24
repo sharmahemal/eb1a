@@ -29,16 +29,22 @@ $ogFile = in_array($page, ['blog-post', 'news-article'], true) ? $params['item']
 $ogImage = asset('img/' . $ogFile);
 $ogSize = @getimagesize(__DIR__ . '/../assets/img/' . $ogFile) ?: null;
 
+/* One Organization and WebSite definition for every page. */
+if ($page !== '404') {
+    $site = json_decode(file_get_contents(__DIR__ . '/../data/organization-schema.json'), true)['@graph'];
+    $rest = array_filter($structured['@graph'] ?? [], fn($n) => !in_array($n['@type'] ?? '', ['Organization', 'WebSite'], true));
+    $structured = ['@context' => 'https://schema.org', '@graph' => array_merge($site, array_values($rest))];
+}
+
 /* Keep structured data in step with the brand, the visible metadata and the FAQs. */
 if (!empty($structured['@graph'])) {
     foreach ($structured['@graph'] as &$node) {
         $type = $node['@type'] ?? '';
-        if ($type === 'Organization' || $type === 'WebSite') {
-            $node['name'] = SITE_BRAND;
-        } elseif (isset($node['url'], $node['description'])) {
+        if ($type !== 'Organization' && $type !== 'WebSite' && isset($node['url'], $node['description'])) {
             $node['description'] = $pageDesc;
         }
-        if ($type === 'Article') {
+        if (in_array($type, ['Article', 'BlogPosting', 'NewsArticle'], true)) {
+            $node['author'] = ['@type' => 'Organization', 'name' => 'EB1A.io Team', 'url' => seo_absolute('/who-we-are/about-us')];
             $node['image'] = $ogImage;
             if (!empty($node['datePublished'])) $node['dateModified'] = $params['item']['updated'] ?? $node['datePublished'];
         }

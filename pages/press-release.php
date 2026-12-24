@@ -17,7 +17,7 @@ $others = array_values(array_filter($PRESS_RELEASES, fn($x) => $x['slug'] !== $p
         <span><?= icon('calendar') ?> <?= e($pr['date']) ?></span>
         <span class="tag"><?= e($pr['category']) ?></span>
       </div>
-      <img class="post-hero-img" src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>">
+      <img class="post-hero-img" src="<?= img($pr['image']) ?>" <?= img_size($pr['image']) ?> alt="<?= e($pr['title']) ?>">
       <div class="prose"><?= $pr['content'] ?></div>
       <div class="post-cta">
         <div>
@@ -33,7 +33,7 @@ $others = array_values(array_filter($PRESS_RELEASES, fn($x) => $x['slug'] !== $p
         <h3>More Press Releases</h3>
         <?php foreach (array_slice($others, 0, 4) as $o): ?>
           <a class="side-post" href="<?= press_url($o) ?>">
-            <img src="<?= img($o['image']) ?>" alt="<?= e($o['title']) ?>" loading="lazy">
+            <img src="<?= img($o['image']) ?>" <?= img_size($o['image']) ?> alt="<?= e($o['title']) ?>" loading="lazy">
             <span><?= e($o['title']) ?><small><?= e($o['date']) ?></small></span>
           </a>
         <?php endforeach; ?>

@@ -37,6 +37,9 @@ require __DIR__ . '/seo.php';
 <script type="application/ld+json"><?= json_encode($structured, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
 <?php endif; ?>
 <link rel="icon" type="image/png" href="<?= img('favicon.png') ?>">
+<?php if ($page === 'home'): ?>
+<link rel="preload" as="image" href="<?= img('hero-global.jpg') ?>" fetchpriority="high">
+<?php endif; ?>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -54,7 +57,7 @@ require __DIR__ . '/seo.php';
 <header class="site-header<?= $page === 'home' ? ' home-header' : '' ?>">
   <div class="container nav-wrap">
     <a class="brand" href="<?= url('home') ?>" aria-label="<?= e(SITE_NAME) ?> home">
-      <img src="<?= img('logo.png') ?>" alt="EB1A.io logo" width="52" height="52">
+      <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
       <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
     </a>
 

@@ -54,17 +54,17 @@ page_hero('Contact Us', 'Get in touch — we would love to hear about your goals
   <div class="container contact-cards">
     <div class="contact-card">
       <span class="service-ico"><?= icon('pin') ?></span>
-      <h3>Our Address</h3>
+      <h2 class="card-title">Our Address</h2>
       <p><?= e(CONTACT_ADDRESS) ?></p>
     </div>
     <div class="contact-card">
       <span class="service-ico"><?= icon('mail') ?></span>
-      <h3>Email Address</h3>
+      <h2 class="card-title">Email Address</h2>
       <p><a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></p>
     </div>
     <div class="contact-card">
       <span class="service-ico"><?= icon('calendar') ?></span>
-      <h3>Book a Call</h3>
+      <h2 class="card-title">Book a Call</h2>
       <p><a href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Free 30-minute session</a></p>
     </div>
   </div>

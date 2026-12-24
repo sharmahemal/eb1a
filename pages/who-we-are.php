@@ -8,13 +8,13 @@ page_hero('Who We Are', 'An expert team dedicated to delivering exceptional valu
     <a class="hub-card" href="<?= url('about-us') ?>">
       <span class="service-ico"><?= icon('users') ?></span>
       <h2>About Us</h2>
-      <p>10 years of experience in Green Card &amp; Visa Immigration, with certified and reliable consultants.</p>
+      <p>See how EB1A.io helps professionals plan their immigration cases.</p>
       <span class="link-arrow">Read About Us <?= icon('arrow') ?></span>
     </a>
     <a class="hub-card" href="<?= url('why-choose-us') ?>">
       <span class="service-ico"><?= icon('shield') ?></span>
       <h2>Why Choose Us</h2>
-      <p>Expert guidance, a proven track record and personalized support for your unique immigration needs.</p>
+      <p>Expert guidance, evidence-led planning and personalized support for your unique immigration needs.</p>
       <span class="link-arrow">Why Choose Us <?= icon('arrow') ?></span>
     </a>
   </div>

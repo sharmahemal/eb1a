@@ -6,17 +6,16 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
   <section class="section">
     <div class="container split">
       <div class="split-media stacked">
-        <img src="<?= img('about-2.jpg') ?>" alt="Smiling professional holding a U.S. flag" loading="lazy">
-        <div class="exp-badge"><strong>10</strong><span>Years of<br>Experience</span></div>
+        <img src="<?= img('about-2.jpg') ?>" <?= img_size('about-2.jpg') ?> alt="Smiling professional holding a U.S. flag" loading="lazy">
       </div>
       <div class="split-text">
         <span class="eyebrow">About Us</span>
-        <h2>10 years of experience <span class="accent">Green Card &amp; Visa Immigration</span></h2>
-        <p class="lead">We provide an expert team dedicated to delivering exceptional value for your immigration journey. Our certified and reliable Immigration Consultants are committed to helping you achieve a successful outcome on your case.</p>
-        <p>We specialize in all types of immigration visas and offer comprehensive services for various countries worldwide.</p>
+        <h2>What we <span class="accent">do</span></h2>
+        <p class="lead">EB1A.io is a consulting firm in Dallas, Texas. We help professionals prepare for EB-1A, EB-2 NIW, O-1A and UK Global Talent applications. We review your profile, find the gaps in your evidence and build a plan to close them.</p>
+        <p>We are not a law firm, and we do not give legal advice or represent you before immigration authorities. For legal advice, please work with a qualified immigration attorney.</p>
         <ul class="check-list">
           <li><?= icon('check') ?>Expert guidance for EB1A, EB2 NIW, and O1A visas</li>
-          <li><?= icon('check') ?>Trusted consultants with a proven track record</li>
+          <li><?= icon('check') ?>A clear plan based on your own evidence</li>
           <li><?= icon('check') ?>Personalized support for your unique immigration needs</li>
         </ul>
         <div class="btn-row"><?= btn_book('Start Your Journey Today') ?></div>
@@ -27,13 +26,13 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
   <section class="section tinted">
     <div class="container split reverse serve-split">
       <div class="split-media">
-        <img src="<?= img($companyImage) ?>" alt="Logos of companies including Walmart, Apple, Microsoft, Amazon and Netflix" loading="lazy" class="logo-cloud">
+        <img src="<?= img($companyImage) ?>" <?= img_size($companyImage) ?> alt="Logos of companies including Walmart, Apple, Microsoft, Amazon and Netflix" loading="lazy" class="logo-cloud">
       </div>
       <div class="split-text">
         <span class="eyebrow">Who We Serve</span>
         <h2>Empowering top performers to <span class="accent">break limits and lead with impact.</span></h2>
         <p class="lead">We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
-        <p>With years of experience, we’ve helped countless individuals achieve their dreams of working and thriving abroad. Our team is dedicated to providing personalized strategies to meet your unique goals.</p>
+        <p>Every case starts with the evidence you already have. Our team is dedicated to providing personalized strategies to meet your unique goals.</p>
         <div class="mini-stats<?= $showUsServiceDetails ? ' detailed' : '' ?>">
           <?php if ($showUsServiceDetails): ?>
           <div><strong>3</strong><span>US visa pathways (EB-1A, EB-2 NIW, O-1A)</span></div>
@@ -54,7 +53,7 @@ function why_block(): void
 {
     $reasons = [
         ['shield',  'Expert Guidance',            'Expert guidance for EB1A, EB2 NIW, and O1A visas, with personalized strategies to meet your unique goals.'],
-        ['award',   'Proven Track Record',        'Trusted consultants with a proven track record of helping professionals achieve their dreams of working and thriving abroad.'],
+        ['award',   'Evidence-Led Planning',      'We map your work to the official criteria, show you where the gaps are and set the order to close them.'],
         ['users',   'Personalized Support',       'Personalized support for your unique immigration needs. Every question is patiently addressed with actionable feedback.'],
         ['target',  'Honest Profile Evaluation',  'We map your profile carefully against all 10 criteria, evaluate it honestly, and give you a practical roadmap.'],
         ['bulb',    'Extraordinary Ability Specialists', 'We understand how to frame engineering, research and leadership work as extraordinary ability evidence.'],
@@ -90,7 +89,7 @@ function why_block(): void
         <div class="btn-row"><a class="btn btn-light btn-arrow" href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a Free Assessment<span class="btn-circle"><?= icon('arrow-ur') ?></span></a></div>
       </div>
       <div class="split-media">
-        <img src="<?= img('hero-1.jpg') ?>" alt="Engineer planning system architecture on a whiteboard" loading="lazy" class="rounded-img">
+        <img src="<?= img('hero-1.jpg') ?>" <?= img_size('hero-1.jpg') ?> alt="Engineer planning system architecture on a whiteboard" loading="lazy" class="rounded-img">
       </div>
     </div>
   </section>
