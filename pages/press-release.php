@@ -41,7 +41,7 @@ $others = array_values(array_filter($PRESS_RELEASES, fn($x) => $x['slug'] !== $p
       <div class="side-card side-cta">
         <h3>Our Services</h3>
         <ul>
-          <?php foreach ($SERVICES as $s): ?>
+          <?php foreach ($footerServices as $s): ?>
             <li><a href="<?= service_url($s) ?>"><?= icon($s['icon']) ?><?= e($s['title']) ?></a></li>
           <?php endforeach; ?>
         </ul>

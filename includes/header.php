@@ -1,6 +1,10 @@
 <?php
-$pageTitle = isset($title) && $title !== '' ? $title . ' | ' . SITE_NAME : SITE_TAGLINE;
+$pageTitle = isset($title) && $title !== '' ? $title . ' | ' . SITE_BRAND : SITE_TAGLINE;
+if (mb_strlen($pageTitle) > 60 && !empty($title)) $pageTitle = $title;   // Google cuts long titles
 $pageDesc  = $description ?? 'Expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching for professionals pursuing a U.S. green card.';
+$coreMeta = require __DIR__ . '/../data/meta.php';
+if (isset($coreMeta[$path]) && $page !== '404') [$pageTitle, $pageDesc] = $coreMeta[$path];
+$pageDesc = meta_trim($pageDesc);
 require __DIR__ . '/seo.php';
 ?><!DOCTYPE html>
 <html lang="en">
@@ -13,8 +17,14 @@ require __DIR__ . '/seo.php';
 <meta property="og:description" content="<?= e($pageDesc) ?>">
 <meta property="og:type" content="<?= e($ogType) ?>">
 <meta name="robots" content="<?= e($robots) ?>">
-<meta name="author" content="<?= e(SITE_NAME) ?>">
-<meta property="og:site_name" content="<?= e(SITE_NAME) ?> Green Card Experts">
+<meta name="author" content="<?= e(SITE_BRAND) ?>">
+<meta property="og:site_name" content="<?= e(SITE_BRAND) ?>">
+<meta property="og:image" content="<?= e($ogImage) ?>">
+<?php if ($ogSize): ?>
+<meta property="og:image:width" content="<?= (int) $ogSize[0] ?>">
+<meta property="og:image:height" content="<?= (int) $ogSize[1] ?>">
+<?php endif; ?>
+<meta name="twitter:image" content="<?= e($ogImage) ?>">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="<?= e($pageTitle) ?>">
@@ -44,7 +54,7 @@ require __DIR__ . '/seo.php';
 <header class="site-header<?= $page === 'home' ? ' home-header' : '' ?>">
   <div class="container nav-wrap">
     <a class="brand" href="<?= url('home') ?>" aria-label="<?= e(SITE_NAME) ?> home">
-      <img src="<?= img('logo.png') ?>" alt="" width="52" height="52">
+      <img src="<?= img('logo.png') ?>" alt="EB1A.io logo" width="52" height="52">
       <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
     </a>
 

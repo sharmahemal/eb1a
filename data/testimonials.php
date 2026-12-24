@@ -5,7 +5,7 @@ return [
         'name' => 'Krunal',
         'role' => 'Data Scientist',
         'badge' => 'TECH',
-        'quote' => 'Hard work, persistence, and the right guidance pay off.',
+        'quote' => 'O-1A approved through the agent route, with EB-1A planning next.',
         'theme' => 'dark',
         'messages' => [
             [
@@ -27,7 +27,7 @@ return [
         'name' => 'Rahul',
         'role' => 'Project Manager',
         'badge' => 'PM',
-        'quote' => 'Another dream turned into reality.',
+        'quote' => 'One milestone reached, and EB-1A strategy is the next step.',
         'theme' => 'dark',
         'messages' => [
             [
@@ -53,7 +53,7 @@ return [
         'name' => 'Samir',
         'role' => 'Water / Wastewater Engineer',
         'badge' => 'ENG',
-        'quote' => 'From NOID to EB1A Approval — When the profile truly speaks.',
+        'quote' => 'EB-1A approved after replying to a Notice of Intent to Deny.',
         'theme' => 'light',
         'messages' => [
             [
@@ -74,7 +74,7 @@ return [
         'name' => 'Tapan',
         'role' => 'Solution Architect & Director',
         'badge' => 'ARCH',
-        'quote' => 'The message that changes everything — Green Card Approved.',
+        'quote' => 'A long-awaited milestone: the green card is approved.',
         'theme' => 'light',
         'messages' => [
             [

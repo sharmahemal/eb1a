@@ -17,7 +17,7 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
         <span><?= icon('calendar') ?> <?= e($pr['date']) ?></span>
         <span class="tag"><?= e($pr['category']) ?></span>
       </div>
-      <img class="post-hero-img" src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>">
+      <img class="post-hero-img" src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" <?= img_size($pr['image']) ?>>
       <div class="prose"><?= $pr['content'] ?></div>
       <div class="post-cta">
         <div>
@@ -41,7 +41,7 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
       <div class="side-card side-cta">
         <h3>Our Services</h3>
         <ul>
-          <?php foreach ($SERVICES as $s): ?>
+          <?php foreach ($footerServices as $s): ?>
             <li><a href="<?= service_url($s) ?>"><?= icon($s['icon']) ?><?= e($s['title']) ?></a></li>
           <?php endforeach; ?>
         </ul>

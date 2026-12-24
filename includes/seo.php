@@ -5,7 +5,6 @@ $seo = $seoPages[$path] ?? null;
 $canonical = $page === '404' ? '' : ($path === '' ? url('home') : (PRETTY_URLS ? base_url() . '/' . $path : base_url() . '/index.php?route=' . rawurlencode($path)));
 $ogType = in_array($page, ['blog-post', 'news-article'], true) ? 'article' : 'website';
 $robots = $page === '404' ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
-if ($page === 'home' && $seo) $pageTitle = $seo['title'];
 function seo_absolute($value) {
     if (is_array($value)) {
         foreach ($value as $key => $child) $value[$key] = seo_absolute($child);
@@ -20,3 +19,37 @@ function seo_absolute($value) {
     return $value;
 }
 $structured = $seo ? seo_absolute($seo['structured']) : null;
+
+if ($page === 'news-article' && in_array($params['item']['slug'], require __DIR__ . '/../data/noindex-news.php', true)) {
+    $robots = 'noindex, follow';
+}
+
+/* Social share image: the article's own picture, otherwise the site default. */
+$ogFile = in_array($page, ['blog-post', 'news-article'], true) ? $params['item']['image'] : 'og-default.jpg';
+$ogImage = asset('img/' . $ogFile);
+$ogSize = @getimagesize(__DIR__ . '/../assets/img/' . $ogFile) ?: null;
+
+/* Keep structured data in step with the brand, the visible metadata and the FAQs. */
+if (!empty($structured['@graph'])) {
+    foreach ($structured['@graph'] as &$node) {
+        $type = $node['@type'] ?? '';
+        if ($type === 'Organization' || $type === 'WebSite') {
+            $node['name'] = SITE_BRAND;
+        } elseif (isset($node['url'], $node['description'])) {
+            $node['description'] = $pageDesc;
+        }
+        if ($type === 'Article') {
+            $node['image'] = $ogImage;
+            if (!empty($node['datePublished'])) $node['dateModified'] = $params['item']['updated'] ?? $node['datePublished'];
+        }
+    }
+    unset($node);
+}
+$faqSchema = $page === 'faqs' ? $FAQS : ($page === 'home' ? array_slice($FAQS, 4, 5) : []);
+if ($faqSchema) {
+    $structured = $structured ?: ['@context' => 'https://schema.org', '@graph' => []];
+    $structured['@graph'][] = ['@type' => 'FAQPage', '@id' => $canonical . '#faq', 'mainEntity' => array_map(
+        fn($f) => ['@type' => 'Question', 'name' => $f['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f['a']]],
+        array_values($faqSchema)
+    )];
+}

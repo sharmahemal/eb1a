@@ -105,6 +105,13 @@
     });
   });
 
+  // Measure booking and WhatsApp clicks in Google Analytics.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="calendly.com"], a[href*="wa.me"]');
+    if (!a || typeof window.gtag !== 'function') return;
+    window.gtag('event', a.href.indexOf('wa.me') > -1 ? 'whatsapp_click' : 'book_call_click', { page_path: location.pathname });
+  });
+
   // Back to top (works on desktop and mobile; header is sticky so #top alone does nothing)
   document.querySelectorAll('.to-top').forEach(function (a) {
     a.addEventListener('click', function (e) {

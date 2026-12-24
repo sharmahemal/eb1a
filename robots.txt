@@ -1,6 +1,3 @@
-User-agent: *
-Allow: /
-
 # Search and AI answer crawlers (keep allowed)
 User-agent: Googlebot
 User-agent: Bingbot
@@ -11,14 +8,11 @@ User-agent: Perplexity-User
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: Applebot
-
+User-agent: *
 Allow: /
-Sitemap: https://eb1a.io/sitemap.xml
-
-
 Disallow: /data/
 Disallow: /includes/
 Disallow: /pages/
 Disallow: /storage/
 
-
+Sitemap: https://eb1a.io/sitemap.xml

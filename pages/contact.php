@@ -88,7 +88,7 @@ page_hero('Contact Us', 'Get in touch — we would love to hear about your goals
       </div>
     </div>
 
-    <form class="contact-form" method="post" action="<?= url('contact') ?>#form" novalidate>
+    <form class="contact-form" method="post" action="<?= url('contact') ?>#form">
       <?php if ($sent): ?>
         <div class="alert success">Thank you! Your message has been sent. We’ll get back to you shortly.</div>
       <?php endif; ?>

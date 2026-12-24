@@ -65,6 +65,14 @@ if (isset($historicalRedirects[$path])) {
         $target = url('news', $finalSlug);
     }
 }
+// One address per page: /index.php and trailing slashes go to the clean URL.
+$requestPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+if ($target === null && PRETTY_URLS && !isset($_GET['route']) && in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true)) {
+    $hasIndex = strpos($requestPath, base_path() . '/index.php') === 0;
+    if ($hasIndex || ($path !== '' && str_ends_with($requestPath, '/'))) {
+        $target = url($path === '' ? 'home' : $path);
+    }
+}
 if ($target !== null) {
     $query = $_GET;
     unset($query['route']);
@@ -118,17 +126,17 @@ foreach (['eb1a-green-card', 'eb2-niw-green-card', 'o1a-visa', 'uk-global-talent
         $headerServices[$serviceSlug] = $servicesBySlug[$serviceSlug];
     }
 }
-/* Pages set $title, $description and output their HTML. */
-ob_start();
-require __DIR__ . '/pages/' . $page . '.php';
-$content = ob_get_clean();
-
 $footerServices = $headerServices + $servicesBySlug;
 // Keep immigration and profile-building links together before coaching.
 if (isset($footerServices['career-coaching'])) {
     unset($footerServices['career-coaching']);
     $footerServices['career-coaching'] = $servicesBySlug['career-coaching'];
 }
+/* Pages set $title, $description and output their HTML. */
+ob_start();
+require __DIR__ . '/pages/' . $page . '.php';
+$content = ob_get_clean();
+
 require __DIR__ . '/includes/header.php';
 echo $content;
 require __DIR__ . '/includes/footer.php';

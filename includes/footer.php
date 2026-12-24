@@ -4,7 +4,7 @@
   <div class="container footer-grid">
     <div class="footer-about">
       <a class="brand brand-light" href="<?= url('home') ?>">
-        <img src="<?= img('logo.png') ?>" alt="" width="52" height="52">
+        <img src="<?= img('logo.png') ?>" alt="EB1A.io logo" width="52" height="52">
         <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
       </a>
       <p>We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>

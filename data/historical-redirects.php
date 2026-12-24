@@ -4,14 +4,15 @@ return [
     'eb1a-profile-building' => ['what-we-do', 'eb1a-profile-building'],
     'o1a-profile-building' => ['what-we-do', 'o1a-profile-building'],
     'blogs' => ['blog'],
+    'contact' => ['contact'],
     'eb1a-o-1a-or-niw-which-one-is-actually-yours' => ['blog', 'eb1a-vs-o1a-vs-eb2-niw'],
     'the-membership-criterion-is-picky-here-is-what-uscis-actually-accepts' => ['blog', 'eb1a-membership-criterion'],
     'what-to-ask-before-you-sign-and-the-red-flags-most-applicants-miss' => ['blog', 'questions-to-ask-immigration-attorney'],
     'how-researchers-translate-their-academic-record-into-an-eb1a-win' => ['blog', 'eb1a-for-researchers'],
     'critical-or-essential-role-is-a-strong-claim-if-you-frame-it-right' => ['blog', 'eb1a-critical-role-criterion'],
-    // Preserve the exact /contact-us/ fallback specified for the two story URLs.
-    'eb1a-success-stories-what-actually-works' => ['contact-us/'],
-    'real-eb1a-success-stories-from-software-engineers' => ['contact-us/'],
+    // Contact Us fallback for the two story URLs (no trailing slash, so there is no second hop).
+    'eb1a-success-stories-what-actually-works' => ['contact'],
+    'real-eb1a-success-stories-from-software-engineers' => ['contact'],
     'eb1a-for-software-engineers-complete-profile-building-guide-india-to-usa' => ['blog', 'eb1a-for-software-engineers'],
     'can-software-engineers-really-qualify-for-eb1a-real-case-analysis' => ['blog', 'eb1a-for-software-engineers'],
     'eb1a-profile-building-guide-for-indian-applicants-what-actually-works' => ['what-we-do', 'eb1a-profile-building'],

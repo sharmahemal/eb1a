@@ -25,6 +25,7 @@ define('PRETTY_URLS', true);
 
 /* Brand & contact details */
 define('SITE_NAME',    'EB1A');
+define('SITE_BRAND',   'EB1A.io');              // used in titles and search metadata
 define('SITE_TAGLINE', 'EB1A Green Card Experts | Fast and Proven Approval Support');
 define('CONTACT_EMAIL', 'contact@eb1a.io');      // contact form messages are sent here
 define('CONTACT_ADDRESS', 'Dallas, Texas, USA');

@@ -19,6 +19,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
+:where(img[width][height]){height:auto}
 a{color:var(--teal);text-decoration:none}
 a:hover{color:var(--purple)}
 h1,h2,h3,h4{color:var(--ink);line-height:1.18;margin:0 0 .5em;font-weight:800;letter-spacing:-.02em}
@@ -115,6 +116,7 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
 .hero-content>*{max-width:640px}
 .hero-content h1,.hero-content .h1{color:#fff;margin-bottom:.4em;font-size:clamp(2rem,4.5vw,60px);line-height:1.09;letter-spacing:-.04em;max-width:710px}
 .hero-content p{max-width:560px;font-size:19px;line-height:1.65;color:rgba(255,255,255,.85)}
+.hero-content p.hero-slogan{color:#fff;font-weight:800;margin-bottom:.4em}
 .hero-kicker{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.105em;color:#7fe0d6;margin-bottom:24px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem}
 .hero-slide.is-active .hero-content>*{animation:rise .8s both}

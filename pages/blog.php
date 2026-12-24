@@ -1,13 +1,13 @@
 <?php
 $title = 'Blog';
-$description = 'Clear, practical guidance on the EB1A visa process, featuring expert insights, step-by-step strategies, and real success tips.';
-page_hero('Blog', 'Our blog is your go-to resource for clear, practical guidance on the EB1A visa process.', ['Resources' => url('resources'), 'Blog' => null], 'banner-building.jpg');
+$description = 'Practical guides on EB-1A, EB-2 NIW, O-1A, UK Global Talent and visa bulletins.';
+page_hero('Blog', 'Clear, practical guidance on U.S. and UK talent visas, green cards and immigration updates.', ['Resources' => url('resources'), 'Blog' => null], 'banner-building.jpg');
 $featured = $POSTS[0];
 ?>
 <section class="section">
   <div class="container">
     <article class="featured-post">
-      <a href="<?= post_url($featured) ?>" class="post-img"><img src="<?= img($featured['image']) ?>" alt=""></a>
+      <a href="<?= post_url($featured) ?>" class="post-img"><img src="<?= img($featured['image']) ?>" alt="<?= e($featured['title']) ?>" <?= img_size($featured['image']) ?>></a>
       <div class="featured-body">
         <span class="eyebrow">Featured</span>
         <div class="post-meta"><span><?= icon('calendar') ?> <?= e($featured['date']) ?></span><span class="tag"><?= e($featured['category']) ?></span></div>

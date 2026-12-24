@@ -2,7 +2,7 @@
 $s = $params['item'];
 $title = $s['title'];
 $description = $s['headline'] . ' — ' . $s['tagline'] . '.';
-page_hero($s['title'], $s['headline'], ['What We Do' => url('what-we-do'), $s['title'] => null], $s['banner']);
+page_hero($s['title'], $s['headline'], ['What We Do' => url('what-we-do'), $s['title'] => null], $s['banner'], $s['slug'] === 'eb1a-green-card' ? btn_book('Book a Consultation') : '');
 
 $related = faqs_tagged($FAQS, $s['faq_tag'], 6);
 if (count($related) < 4) {
@@ -20,7 +20,7 @@ if (count($related) < 4) {
       <?= paras($s['intro']) ?>
     </div>
     <aside class="svc-aside">
-      <img src="<?= img($s['image']) ?>" alt="<?= e($s['title']) ?>">
+      <img src="<?= img($s['image']) ?>" alt="<?= e($s['title']) ?>" <?= img_size($s['image']) ?>>
       <div class="aside-card">
         <h3>Key Highlights</h3>
         <ul class="check-list">

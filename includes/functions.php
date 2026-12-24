@@ -63,7 +63,29 @@ function asset(string $file): string
     return $url;
 }
 
-function img(string $file): string { return asset('img/' . $file); }
+/** Image URL; uses the smaller .webp copy when one sits next to the original. */
+function img(string $file): string
+{
+    $webp = preg_replace('/\.(jpe?g|png)$/i', '.webp', $file);
+    if ($webp !== $file && is_file(dirname(__DIR__) . '/assets/img/' . $webp)) $file = $webp;
+    return asset('img/' . $file);
+}
+
+/** width/height attributes so the page does not jump while images load. */
+function img_size(string $file): string
+{
+    $size = @getimagesize(dirname(__DIR__) . '/assets/img/' . $file);
+    return $size ? $size[3] : '';
+}
+
+/** Keep meta descriptions short enough to show in search results. */
+function meta_trim(string $text, int $max = 155): string
+{
+    if (mb_strlen($text) <= 160) return $text;
+    $cut = mb_substr($text, 0, $max);
+    if (preg_match('/^.{90,}[.!?](?= |$)/su', $cut, $m)) return $m[0];
+    return rtrim(preg_replace('/\s+\S*$/u', '', $cut), ' ,;:—-') . '…';
+}
 
 function e(?string $s): string
 {
@@ -83,6 +105,8 @@ function paras(string $text): string
     foreach (preg_split('/\n\s*\n/', trim($text)) as $p) $out .= '<p>' . e($p) . '</p>';
     return $out;
 }
+
+function str_contains_text(string $haystack, string $needle): bool { return strpos($haystack, $needle) !== false; }
 
 function is_active(string $key): bool
 {

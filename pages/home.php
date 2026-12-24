@@ -2,7 +2,7 @@
 $title = '';
 $description = 'EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.';
 $slides = [
-    ['hero-global.jpg', "Your Talent. Your Future.\nGlobal Opportunities.", 'From U.S. green cards and work visas to the UK Global Talent Visa and personalized career coaching, we help exceptional professionals take their next step.', null, 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT • CAREER COACHING'],
+    ['hero-global.jpg', 'EB-1A, EB-2 NIW and O-1A Strategy for Global Talent', 'From U.S. green cards and work visas to the UK Global Talent Visa and personalized career coaching, we help exceptional professionals take their next step.', null, 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT • CAREER COACHING'],
     ['hero-1.jpg', 'EB-1A Green Card for Extraordinary Ability', 'Simplify and speed up your self-petition journey — no job offer and no labor certification required.', $SERVICES[0]],
     ['hero-2.jpg', 'EB-2 NIW Green Card – Your Launchpad', 'Your Launchpad to the Green Card – Easier Start, Stronger Finish. For experts whose work advances the national interest.', $SERVICES[1]],
     ['hero-3.jpg', 'O-1A Visa – More than a Visa', 'A smart strategy to stay, work, and build your case for the future, with unlimited extensions and multiple employers.', $SERVICES[2]],
@@ -26,7 +26,7 @@ $pathText = [
     <div class="hero-slide<?= $i === 0 ? ' is-active' : '' ?>" style="--hero-bg:url('<?= img($bg) ?>')">
       <div class="container hero-content">
         <span class="hero-kicker"><?= e($slides[$i][4] ?? 'EB-1A • EB-2 NIW • O-1A') ?></span>
-        <?php if ($i === 0): ?><h1><?= nl2br(e($h)) ?></h1><?php else: ?><h2 class="h1"><?= e($h) ?></h2><?php endif; ?>
+        <?php if ($i === 0): ?><h1><?= str_replace('O-1A', '<span style="white-space:nowrap">O-1A</span>', e($h)) ?></h1><p class="hero-slogan">Your Talent. Your Future. Global Opportunities.</p><?php else: ?><h2 class="h1"><?= e($h) ?></h2><?php endif; ?>
         <p><?= e($p) ?></p>
         <div class="hero-actions">
           <?= btn_book('Book a Free Consultation') ?>
@@ -69,7 +69,7 @@ $pathText = [
           <b aria-hidden="true">→</b>
         </button>
         <article class="goal-panel" id="goal-<?= $i ?>" <?= $selected ? '' : 'hidden' ?>>
-          <img src="<?= img($slides[$i + 1][0]) ?>" alt="">
+          <img src="<?= img($slides[$i + 1][0]) ?>" alt="<?= e($label) ?>" <?= img_size($slides[$i + 1][0]) ?> loading="lazy">
           <div>
             <h3><?= e($label) ?></h3>
             <p class="path-tag"><?= e($s['headline']) ?></p>
@@ -129,7 +129,7 @@ $pathText = [
 <section class="section about-agency" id="about-agency">
   <div class="container split">
     <div class="split-media">
-      <img src="<?= img('company-grid.png') ?>" alt="Logos of companies including Walmart, Apple, Microsoft, Amazon and Netflix" loading="lazy" class="logo-cloud">
+      <img src="<?= img('company-grid.png') ?>" alt="Logos of companies including Walmart, Apple, Microsoft, Amazon and Netflix" loading="lazy" class="logo-cloud" <?= img_size('company-grid.png') ?>>
       <div class="caption"><h3>Professionals We’ve Supported</h3>Our clients include professionals working at some of the world’s leading organizations.</div>
     </div>
     <div class="split-text">

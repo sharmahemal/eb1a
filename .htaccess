@@ -15,6 +15,11 @@ DirectoryIndex index.php
 
     # If the site lives in a sub-folder and links break, uncomment and edit:
     # RewriteBase /eb1a-php/
+    # /index.php should not be a second address for the same page.
+    RewriteCond %{HTTP_HOST} ^eb1a\.io(:[0-9]+)?$ [NC]
+    RewriteCond %{THE_REQUEST} \s/+index\.php[?\s] [NC]
+    RewriteRule ^index\.php$ https://eb1a.io/ [R=301,L]
+
     RewriteRule ^(data|includes|pages|storage)/ - [F,L]
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d

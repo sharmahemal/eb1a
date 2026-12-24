@@ -1,7 +1,7 @@
 <?php
 /** Reusable page blocks. */
 
-function page_hero(string $title, string $subtitle, array $crumbs, string $bg = 'banner-building.jpg'): void
+function page_hero(string $title, string $subtitle, array $crumbs, string $bg = 'banner-building.jpg', string $action = ''): void
 { ?>
   <section class="page-hero" style="--hero-bg:url('<?= img($bg) ?>')">
     <div class="container">
@@ -13,6 +13,7 @@ function page_hero(string $title, string $subtitle, array $crumbs, string $bg = 
       </nav>
       <h1><?= e($title) ?></h1>
       <?php if ($subtitle): ?><p><?= e($subtitle) ?></p><?php endif; ?>
+      <?php if ($action): ?><div class="btn-row"><?= $action ?></div><?php endif; ?>
     </div>
   </section>
 <?php }
@@ -134,7 +135,7 @@ function testimonials_block(array $items): void
 function post_card(array $p): void
 { ?>
   <article class="post-card">
-    <a href="<?= post_url($p) ?>" class="post-img"><img src="<?= img($p['image']) ?>" alt="" loading="lazy"></a>
+    <a href="<?= post_url($p) ?>" class="post-img"><img src="<?= img($p['image']) ?>" alt="<?= e($p['title']) ?>" <?= img_size($p['image']) ?> loading="lazy"></a>
     <div class="post-body">
       <div class="post-meta"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span class="tag"><?= e($p['category']) ?></span></div>
       <h3><a href="<?= post_url($p) ?>"><?= e($p['title']) ?></a></h3>
@@ -147,7 +148,7 @@ function post_card(array $p): void
 function news_card(array $pr, bool $hidden = false): void
 { ?>
   <article class="post-card press-card" data-press-card<?= $hidden ? ' hidden' : '' ?>>
-    <a href="<?= news_url($pr) ?>" class="post-img"><img src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" loading="lazy"></a>
+    <a href="<?= news_url($pr) ?>" class="post-img"><img src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" <?= img_size($pr['image']) ?> loading="lazy"></a>
     <div class="post-body">
       <div class="post-meta"><span><?= icon('calendar') ?> <?= e($pr['date']) ?></span><span class="tag"><?= e($pr['category']) ?></span></div>
       <h3><a href="<?= news_url($pr) ?>"><?= e($pr['title']) ?></a></h3>
@@ -157,31 +158,31 @@ function news_card(array $pr, bool $hidden = false): void
   </article>
 <?php }
 
-/** "What We Do" list: intro on the left, numbered services on the right. [Words] in the heading are accented. */
-function services_menu(array $services, string $eyebrow, string $heading, string $intro): void
-{ ?>
-  <div class="container svc-menu">
-    <div class="svc-menu-intro">
-      <span class="eyebrow"><?= e($eyebrow) ?></span>
-      <h2><?= preg_replace('/\[(.+?)\]/', '<span class="accent">$1</span>', e($heading)) ?></h2>
-      <p><?= e($intro) ?></p>
-      <?= btn_book('Book a Free Consultation') ?>
-    </div>
-    <ol class="svc-menu-list">
-      <?php foreach (array_values($services) as $i => $s): ?>
-        <li>
-          <a href="<?= service_url($s) ?>">
-            <span class="svc-menu-num"><?= sprintf('%02d', $i + 1) ?></span>
-            <span class="service-ico"><?= icon($s['icon']) ?></span>
-            <span class="svc-menu-text"><strong><?= e($s['title']) ?></strong><small><?= e($s['tagline']) ?></small></span>
-            <span class="svc-menu-go"><?= icon('arrow-ur') ?></span>
-          </a>
-        </li>
-      <?php endforeach; ?>
-    </ol>
-  </div>
-<?php }
-
+/** "What We Do" list: intro on the left, numbered services on the right. [Words] in the heading are accented. */
+function services_menu(array $services, string $eyebrow, string $heading, string $intro): void
+{ ?>
+  <div class="container svc-menu">
+    <div class="svc-menu-intro">
+      <span class="eyebrow"><?= e($eyebrow) ?></span>
+      <h2><?= preg_replace('/\[(.+?)\]/', '<span class="accent">$1</span>', e($heading)) ?></h2>
+      <p><?= e($intro) ?></p>
+      <?= btn_book('Book a Free Consultation') ?>
+    </div>
+    <ol class="svc-menu-list">
+      <?php foreach (array_values($services) as $i => $s): ?>
+        <li>
+          <a href="<?= service_url($s) ?>">
+            <span class="svc-menu-num"><?= sprintf('%02d', $i + 1) ?></span>
+            <span class="service-ico"><?= icon($s['icon']) ?></span>
+            <span class="svc-menu-text"><strong><?= e($s['title']) ?></strong><small><?= e($s['tagline']) ?></small></span>
+            <span class="svc-menu-go"><?= icon('arrow-ur') ?></span>
+          </a>
+        </li>
+      <?php endforeach; ?>
+    </ol>
+  </div>
+<?php }
+
 function service_card(array $s): void
 { ?>
   <a class="service-card" href="<?= service_url($s) ?>">
