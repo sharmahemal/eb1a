@@ -1,0 +1,64 @@
+EB1A.io WEBSITE PACKAGE - DEVELOPER NOTES
+Prepared 5 December 2026 for the new site (staging: https://i-infotech.com/eb1anew1/)
+
+GOAL
+Rank above EB1A Experts, Jinee Green Card and Smart Immigrant on Google and AI tools
+(ChatGPT, Gemini, Perplexity, Copilot, Claude) and get free leads instead of paying for ads.
+
+FILES (read in this order)
+1 Website Brand Name Audit and SEO Report.pdf
+   Brand name issues, live Google checks, technical SEO fixes.
+2 Missing Pages vs Competitors.pdf
+   The 28 page types competitors have and we don't (about 280 pages), with suggested URLs and priority.
+3 Public Approval Posts Reference Collection.pdf
+   171 public approval posts (law firms, news, Reddit). Reference only. Not EB1A.io clients.
+4 URL SEO Report and Free Leads Plan.pdf
+   Site structure diagram, URL rules, issues, 301 redirects, full old-to-new URL list,
+   plan to get found on Google and every AI tool, plan vs competitors, 12-month plan.
+5 Blog Drafts 20 Themed Posts.pdf
+   20 ready-to-review blog posts built from public stories, each with placeholders for real client stories.
+6 100 Public Story Pages.docx
+   One blog page per public approval story (100 stories). Each page: suggested URL and title,
+   source link, summary table, story, criteria, how a strong case is built, mistakes, FAQs, call to action.
+7 Keyword Research and Content Priorities.pdf
+   Live SEO tool data (Ubersuggest, Ahrefs): competitor traffic, the keywords that bring
+   EB1A Experts its visitors, and the order to build the next guide pages.
+8 Article 1 EB-1A Requirements Guide.pdf
+   First guide article, ready for review. Fill the [square brackets] with real EB1A.io numbers.
+   The grey box at the top holds the URL, title, description, schema and links for the developer.
+screenshots/
+   Screenshots used in report 1.
+
+DECISIONS MADE
+- Add "Case studies" under "Who we are". Hub: /case-studies/
+  Each case study: /case-studies/{role}-{visa}-approval  (example: /case-studies/ai-ml-engineer-eb1a-approval)
+  Only real EB1A.io clients with written consent go here.
+- The 100 public story pages go in the blog (/resources/blog/...), clearly labelled
+  "Public story, not an EB1A.io client" with a link to the source. Never present them as our clients.
+- Large figures (for example 172 citations) were softened to plain wording; small encouraging
+  numbers (for example "only 4 citations") were kept.
+- URLs: lowercase, hyphens, under 60 characters, no dates. 301 redirect every old URL at launch (see file 4).
+- Every page ends with: Book a free assessment, WhatsApp +1-925-789-8533, contact@eb1a.io.
+
+PAGE COUNT
+- New site today:                           173 pages
+- + 100 public story pages:                 273
+- + 20 themed blog posts:                   293
+- + missing page types (about 280):         about 550-600
+  For comparison: EB1A Experts 686, Smart Immigrant 202, Jinee Green Card 155.
+
+CONTENT PRIORITY (from file 7)
+- Guide pages bring the traffic; story pages build trust and convert. Build in this order:
+  1 EB-1A requirements (file 8)  2 O-1A requirements  3 EB-1 India priority date (monthly)
+  4 I-140 premium processing time  5 EB2 NIW processing time  6 H-1B lottery not selected
+  7 EB-1A approval rate  8 EB-1A premium processing  9 Green card spillover predictions
+- Biggest gap is links from other websites (EB1A Experts: 653 linking sites, Domain Rating 32;
+  EB1A.io: 0.6). See file 7 for how to close it.
+
+PUBLISHING
+- Launch with the new site. Put 20-30 of the strongest story pages live at launch, then release
+  the rest gradually. Mass-publishing 100 similar pages at once risks Google treating them as spam
+  and lowering the whole site.
+- Add a line of Gaurav's own comment to each story page before it goes live.
+- Check every source link still works before publishing.
+- Add schema (Article, BreadcrumbList, FAQ), sitemap, llms.txt and allow AI crawlers in robots.txt (see file 4).

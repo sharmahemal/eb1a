@@ -1,0 +1,21 @@
+[17-Dec-2026 13:43:07 America/Chicago] PHP Warning:  Undefined array key 3 in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 21
+[17-Dec-2026 13:43:07 America/Chicago] PHP Fatal error:  Uncaught TypeError: service_url(): Argument #1 ($s) must be of type array, null given, called in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 29 and defined in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php:44
+Stack trace:
+#0 /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php(29): service_url(NULL)
+#1 /home1/wzmsrbte/public_html/website_58d5b286/index.php(67): require('/home1/wzmsrbte...')
+#2 {main}
+  thrown in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php on line 44
+[17-Dec-2026 13:43:14 America/Chicago] PHP Warning:  Undefined array key 3 in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 21
+[17-Dec-2026 13:43:14 America/Chicago] PHP Fatal error:  Uncaught TypeError: service_url(): Argument #1 ($s) must be of type array, null given, called in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 29 and defined in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php:44
+Stack trace:
+#0 /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php(29): service_url(NULL)
+#1 /home1/wzmsrbte/public_html/website_58d5b286/index.php(67): require('/home1/wzmsrbte...')
+#2 {main}
+  thrown in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php on line 44
+[17-Dec-2026 13:43:18 America/Chicago] PHP Warning:  Undefined array key 3 in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 21
+[17-Dec-2026 13:43:18 America/Chicago] PHP Fatal error:  Uncaught TypeError: service_url(): Argument #1 ($s) must be of type array, null given, called in /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php on line 29 and defined in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php:44
+Stack trace:
+#0 /home1/wzmsrbte/public_html/website_58d5b286/pages/home.php(29): service_url(NULL)
+#1 /home1/wzmsrbte/public_html/website_58d5b286/index.php(67): require('/home1/wzmsrbte...')
+#2 {main}
+  thrown in /home1/wzmsrbte/public_html/website_58d5b286/includes/functions.php on line 44

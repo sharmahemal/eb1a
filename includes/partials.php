@@ -1,0 +1,168 @@
+<?php
+/** Reusable page blocks. */
+
+function page_hero(string $title, string $subtitle, array $crumbs, string $bg = 'banner-building.jpg'): void
+{ ?>
+  <section class="page-hero" style="--hero-bg:url('<?= img($bg) ?>')">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="<?= url('home') ?>">Home</a>
+        <?php foreach ($crumbs as $label => $link): ?>
+          <span>/</span><?php if ($link): ?><a href="<?= $link ?>"><?= e($label) ?></a><?php else: ?><span aria-current="page"><?= e($label) ?></span><?php endif; ?>
+        <?php endforeach; ?>
+      </nav>
+      <h1><?= e($title) ?></h1>
+      <?php if ($subtitle): ?><p><?= e($subtitle) ?></p><?php endif; ?>
+    </div>
+  </section>
+<?php }
+
+function section_head(string $eyebrow, string $title, string $text = '', bool $center = true): void
+{ ?>
+  <div class="section-head<?= $center ? ' center' : '' ?>">
+    <?php if ($eyebrow): ?><span class="eyebrow"><?= e($eyebrow) ?></span><?php endif; ?>
+    <h2><?= accent($title) ?></h2>
+    <?php if ($text): ?><p><?= e($text) ?></p><?php endif; ?>
+  </div>
+<?php }
+
+function btn_book(string $label = 'Book a Consultation', string $extra = ''): string
+{
+    return '<a class="btn btn-grad btn-arrow ' . e($extra) . '" href="' . e(BOOKING_URL) . '" target="_blank" rel="noopener">' . e($label) . '<span class="btn-circle">' . icon('arrow-ur') . '</span></a>';
+}
+
+function cta_band(): void
+{ ?>
+  <section class="cta-band">
+    <div class="container cta-inner">
+      <div>
+        <h2>Curious if you qualify for a Green Card or Visa?</h2>
+        <p>Contact us today and book your free 30-minute session to explore how our solutions can support your needs.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-light btn-arrow" href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a Call<span class="btn-circle"><?= icon('arrow-ur') ?></span></a>
+        <a class="btn btn-outline-light" href="<?= url('contact') ?>">Contact Us</a>
+      </div>
+    </div>
+  </section>
+<?php }
+
+function faq_list(array $faqs): void
+{ ?>
+  <div class="faq-list">
+    <?php foreach ($faqs as $i => $f): ?>
+      <details class="faq"<?= $i === 0 ? ' open' : '' ?>>
+        <summary><span><?= e($f['q']) ?></span><span class="faq-ico"><?= icon('plus') ?></span></summary>
+        <div class="faq-body"><?= paras($f['a']) ?></div>
+      </details>
+    <?php endforeach; ?>
+  </div>
+<?php }
+
+function testimonials_block(array $items): void
+{ ?>
+  <section class="section testimonials">
+    <div class="container">
+      <?php section_head('Testimonials', 'What our [Customers Say]', 'Real WhatsApp approval messages and replies from our EB1A team.'); ?>
+      <div class="t-slider" data-slider>
+        <div class="t-track">
+          <?php foreach ($items as $item):
+            $name = $item['name'];
+            $role = $item['role'] ?? 'EB-1A Client';
+            $badge = $item['badge'] ?? 'EB1A';
+            $quote = $item['quote'] ?? '';
+            $theme = ($item['theme'] ?? 'dark') === 'light' ? 'wa-light' : 'wa-dark';
+            $messages = $item['messages'] ?? [];
+          ?>
+            <figure class="t-card wa-card">
+              <div class="wa-chat <?= $theme ?>" aria-label="WhatsApp conversation with <?= e($name) ?>">
+                <div class="wa-chat-inner">
+                  <?php foreach ($messages as $m):
+                    $isEb1a = ($m['from'] ?? '') === 'eb1a';
+                  ?>
+                    <div class="wa-bubble <?= $isEb1a ? 'wa-out' : 'wa-in' ?>">
+                      <?php if (!empty($m['sender'])): ?>
+                        <div class="wa-sender"><?= e($m['sender']) ?></div>
+                      <?php endif; ?>
+                      <?php if (!empty($m['reply_text'])): ?>
+                        <div class="wa-reply-box">
+                          <?php if (!empty($m['reply_sender'])): ?><span class="wa-reply-sender"><?= e($m['reply_sender']) ?></span><?php endif; ?>
+                          <span class="wa-reply-text"><?= e($m['reply_text']) ?></span>
+                        </div>
+                      <?php endif; ?>
+                      <div class="wa-msg">
+                        <?php if (!empty($m['mention'])): ?><span class="wa-mention"><?= e($m['mention']) ?></span> <?php endif; ?>
+                        <?= e($m['text']) ?>
+                      </div>
+                      <div class="wa-meta">
+                        <span class="wa-time"><?= e($m['time'] ?? '') ?></span>
+                        <?php if ($isEb1a): ?><span class="wa-ticks" aria-hidden="true">✓✓</span><?php endif; ?>
+                      </div>
+                      <?php if (!empty($m['reaction'])): ?>
+                        <span class="wa-reaction" aria-hidden="true"><?= e($m['reaction']) ?></span>
+                      <?php endif; ?>
+                    </div>
+                  <?php endforeach; ?>
+                </div>
+              </div>
+              <div class="wa-card-body">
+                <figcaption class="wa-author">
+                  <span class="t-avatar wa-avatar"><?= e(mb_substr($name, 0, 1)) ?></span>
+                  <div class="wa-author-info">
+                    <strong><?= e($name) ?></strong>
+                    <div class="t-stars" aria-label="5 out of 5 stars"><?= str_repeat(icon('star', 'ico star'), 5) ?></div>
+                  </div>
+                </figcaption>
+                <div class="wa-role-pill">
+                  <span class="wa-badge"><?= e($badge) ?></span>
+                  <span class="wa-role"><?= e($role) ?></span>
+                </div>
+                <blockquote class="wa-quote">“<?= e($quote) ?>”</blockquote>
+              </div>
+            </figure>
+          <?php endforeach; ?>
+        </div>
+        <div class="t-controls">
+          <button class="round-btn" data-prev aria-label="Previous"><?= icon('arrow-l') ?></button>
+          <button class="round-btn" data-next aria-label="Next"><?= icon('arrow') ?></button>
+        </div>
+      </div>
+    </div>
+  </section>
+<?php }
+
+function post_card(array $p): void
+{ ?>
+  <article class="post-card">
+    <a href="<?= post_url($p) ?>" class="post-img"><img src="<?= img($p['image']) ?>" alt="" loading="lazy"></a>
+    <div class="post-body">
+      <div class="post-meta"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span class="tag"><?= e($p['category']) ?></span></div>
+      <h3><a href="<?= post_url($p) ?>"><?= e($p['title']) ?></a></h3>
+      <p><?= e($p['excerpt']) ?></p>
+      <a href="<?= post_url($p) ?>" class="link-arrow">Read More <?= icon('arrow') ?></a>
+    </div>
+  </article>
+<?php }
+
+function news_card(array $pr, bool $hidden = false): void
+{ ?>
+  <article class="post-card press-card" data-press-card<?= $hidden ? ' hidden' : '' ?>>
+    <a href="<?= news_url($pr) ?>" class="post-img"><img src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" loading="lazy"></a>
+    <div class="post-body">
+      <div class="post-meta"><span><?= icon('calendar') ?> <?= e($pr['date']) ?></span><span class="tag"><?= e($pr['category']) ?></span></div>
+      <h3><a href="<?= news_url($pr) ?>"><?= e($pr['title']) ?></a></h3>
+      <p><?= e($pr['excerpt']) ?></p>
+      <a href="<?= news_url($pr) ?>" class="link-arrow">Read Update <?= icon('arrow') ?></a>
+    </div>
+  </article>
+<?php }
+
+function service_card(array $s): void
+{ ?>
+  <a class="service-card" href="<?= service_url($s) ?>">
+    <span class="service-ico"><?= icon($s['icon']) ?></span>
+    <h3><?= e($s['title']) ?></h3>
+    <p><?= e($s['tagline']) ?></p>
+    <span class="link-arrow">Learn More <?= icon('arrow') ?></span>
+  </a>
+<?php }

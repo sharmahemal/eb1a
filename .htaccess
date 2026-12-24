@@ -1,0 +1,30 @@
+# Clean URLs (Apache). Keep this file next to index.php.
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Normalize production URLs before routing, including static files.
+    RewriteCond %{HTTP_HOST} ^www\.eb1a\.io(:[0-9]+)?$ [NC]
+    RewriteRule ^ https://eb1a.io%{REQUEST_URI} [R=301,L,NE]
+
+    RewriteCond %{HTTP_HOST} ^eb1a\.io(:[0-9]+)?$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !^https$ [NC]
+    RewriteRule ^ https://eb1a.io%{REQUEST_URI} [R=301,L,NE]
+
+    # If the site lives in a sub-folder and links break, uncomment and edit:
+    # RewriteBase /eb1a-php/
+    RewriteRule ^(data|includes|pages|storage)/ - [F,L]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
