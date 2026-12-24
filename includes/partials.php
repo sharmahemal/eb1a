@@ -157,6 +157,31 @@ function news_card(array $pr, bool $hidden = false): void
   </article>
 <?php }
 
+/** "What We Do" list: intro on the left, numbered services on the right. [Words] in the heading are accented. */
+function services_menu(array $services, string $eyebrow, string $heading, string $intro): void
+{ ?>
+  <div class="container svc-menu">
+    <div class="svc-menu-intro">
+      <span class="eyebrow"><?= e($eyebrow) ?></span>
+      <h2><?= preg_replace('/\[(.+?)\]/', '<span class="accent">$1</span>', e($heading)) ?></h2>
+      <p><?= e($intro) ?></p>
+      <?= btn_book('Book a Free Consultation') ?>
+    </div>
+    <ol class="svc-menu-list">
+      <?php foreach (array_values($services) as $i => $s): ?>
+        <li>
+          <a href="<?= service_url($s) ?>">
+            <span class="svc-menu-num"><?= sprintf('%02d', $i + 1) ?></span>
+            <span class="service-ico"><?= icon($s['icon']) ?></span>
+            <span class="svc-menu-text"><strong><?= e($s['title']) ?></strong><small><?= e($s['tagline']) ?></small></span>
+            <span class="svc-menu-go"><?= icon('arrow-ur') ?></span>
+          </a>
+        </li>
+      <?php endforeach; ?>
+    </ol>
+  </div>
+<?php }
+
 function service_card(array $s): void
 { ?>
   <a class="service-card" href="<?= service_url($s) ?>">

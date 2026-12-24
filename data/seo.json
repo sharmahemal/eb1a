@@ -52,7 +52,7 @@
   },
   "what-we-do": {
     "title": "What We Do | EB1A",
-    "description": "EB1A Green Card, EB2 NIW Green Card, O-1A Visa, Career Coaching, EB1A Profile Building and O1A Profile Building.",
+    "description": "EB1A Green Card, EB2 NIW Green Card, O-1A Visa, UK Global Talent Visa and Career Coaching.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -92,7 +92,7 @@
           "@id": "/what-we-do/#webpage",
           "url": "/what-we-do/",
           "name": "What We Do",
-          "description": "EB1A Green Card, EB2 NIW Green Card, O-1A Visa, Career Coaching, EB1A Profile Building and O1A Profile Building.",
+          "description": "EB1A Green Card, EB2 NIW Green Card, O-1A Visa, UK Global Talent Visa and Career Coaching.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"

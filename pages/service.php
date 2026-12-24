@@ -61,11 +61,6 @@ if (count($related) < 4) {
 <?php endif; ?>
 
 <section class="section tinted">
-  <div class="container">
-    <?php section_head('Explore More', 'Other Ways We [Can Help]'); ?>
-    <div class="services-grid">
-      <?php foreach ($SERVICES as $o) if ($o['slug'] !== $s['slug']) service_card($o); ?>
-    </div>
-  </div>
+  <?php services_menu(array_filter($headerServices, fn($o) => $o['slug'] !== $s['slug']), 'Explore More', 'Other Ways We [Can Help]', 'Compare our other services and choose the one that fits your profile and goals.'); ?>
 </section>
 <?php cta_band(); ?>

@@ -110,11 +110,6 @@ if ($page === null) {
 }
 $CURRENT_SECTION = $sectionOf[$page] ?? '';
 
-/* Pages set $title, $description and output their HTML. */
-ob_start();
-require __DIR__ . '/pages/' . $page . '.php';
-$content = ob_get_clean();
-
 // Match the homepage banner order. Additional services stay in the footer.
 $servicesBySlug = array_column($SERVICES, null, 'slug');
 $headerServices = [];
@@ -123,6 +118,11 @@ foreach (['eb1a-green-card', 'eb2-niw-green-card', 'o1a-visa', 'uk-global-talent
         $headerServices[$serviceSlug] = $servicesBySlug[$serviceSlug];
     }
 }
+/* Pages set $title, $description and output their HTML. */
+ob_start();
+require __DIR__ . '/pages/' . $page . '.php';
+$content = ob_get_clean();
+
 $footerServices = $headerServices + $servicesBySlug;
 // Keep immigration and profile-building links together before coaching.
 if (isset($footerServices['career-coaching'])) {

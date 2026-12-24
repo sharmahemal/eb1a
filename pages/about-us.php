@@ -5,11 +5,6 @@ page_hero('About Us', 'Empowering top performers to break limits and lead with i
 about_block('company-grid.png', true);
 ?>
 <section class="section">
-  <div class="container">
-    <?php section_head('What We Do', 'Services Built Around [Your Goals]'); ?>
-    <div class="services-grid">
-      <?php foreach ($SERVICES as $s) service_card($s); ?>
-    </div>
-  </div>
+  <?php services_menu($headerServices, 'What We Do', 'Services Built Around [Your Goals]', 'Three US visa pathways, the UK Global Talent Visa and career coaching. Choose the service that fits where you want to go next.'); ?>
 </section>
 <?php cta_band(); ?>

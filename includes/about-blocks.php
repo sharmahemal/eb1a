@@ -25,7 +25,7 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
   </section>
 
   <section class="section tinted">
-    <div class="container split reverse">
+    <div class="container split reverse serve-split">
       <div class="split-media">
         <img src="<?= img($companyImage) ?>" alt="Logos of companies including Walmart, Apple, Microsoft, Amazon and Netflix" loading="lazy" class="logo-cloud">
       </div>
@@ -34,14 +34,14 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
         <h2>Empowering top performers to <span class="accent">break limits and lead with impact.</span></h2>
         <p class="lead">We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
         <p>With years of experience, we’ve helped countless individuals achieve their dreams of working and thriving abroad. Our team is dedicated to providing personalized strategies to meet your unique goals.</p>
-        <div class="mini-stats">
+        <div class="mini-stats<?= $showUsServiceDetails ? ' detailed' : '' ?>">
           <?php if ($showUsServiceDetails): ?>
-          <div><strong>3</strong><span>US visa pathways<br>(EB-1A, EB-2 NIW, O-1A)</span></div>
-          <div><strong>6</strong><span>Service lines<br>(3 paths + 3 support services)</span></div>
-          <div><strong>30 min</strong><span>Free discovery call<br>(eligibility only)</span></div>
+          <div><strong>3</strong><span>US visa pathways (EB-1A, EB-2 NIW, O-1A)</span></div>
+          <div><strong>5</strong><span>Service lines (3 US paths + UK Global Talent + Career Coaching)</span></div>
+          <div><strong>30 min</strong><span>Free discovery call (eligibility only)</span></div>
           <?php else: ?>
           <div><strong>3</strong><span>Visa pathways</span></div>
-          <div><strong>6</strong><span>Specialist services</span></div>
+          <div><strong>5</strong><span>Specialist services</span></div>
           <div><strong>30 min</strong><span>Free profile assessment</span></div>
           <?php endif; ?>
         </div>
