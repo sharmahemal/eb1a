@@ -4,6 +4,7 @@ if (mb_strlen($pageTitle) > 60 && !empty($title)) $pageTitle = $title;   // Goog
 $pageDesc  = $description ?? 'Expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching for professionals pursuing a U.S. green card.';
 $coreMeta = require __DIR__ . '/../data/meta.php';
 if (isset($coreMeta[$path]) && $page !== '404') [$pageTitle, $pageDesc] = $coreMeta[$path];
+if ($page === 'blog-post') $pageTitle = (require __DIR__ . '/../data/seo-titles.php')[$params['item']['slug']] ?? $pageTitle;
 $pageDesc = meta_trim($pageDesc);
 require __DIR__ . '/seo.php';
 ?><!DOCTYPE html>
