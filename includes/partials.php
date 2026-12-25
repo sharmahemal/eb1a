@@ -111,7 +111,7 @@ function testimonials_block(array $items): void
                   <span class="t-avatar wa-avatar"><?= e(mb_substr($name, 0, 1)) ?></span>
                   <div class="wa-author-info">
                     <strong><?= e($name) ?></strong>
-                    <div class="t-stars" aria-label="5 out of 5 stars"><?= str_repeat(icon('star', 'ico star'), 5) ?></div>
+                    <div class="t-stars" role="img" aria-label="5 out of 5 stars"><?= str_repeat(icon('star', 'ico star'), 5) ?></div>
                   </div>
                 </figcaption>
                 <div class="wa-role-pill">

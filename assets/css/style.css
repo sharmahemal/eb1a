@@ -605,7 +605,7 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
 .wa-dark .wa-out{align-self:flex-end;background:#005c4b;color:#e9edef;border-top-right-radius:2px}
 .wa-light .wa-in{align-self:flex-start;background:#ffffff;color:#111b21;border-top-left-radius:2px}
 .wa-light .wa-out{align-self:flex-end;background:#d9fdd3;color:#111b21;border-top-right-radius:2px}
-.wa-sender{font-size:.7rem;font-weight:800;margin-bottom:2px;color:#53bdeb}
+.wa-sender{font-size:.7rem;font-weight:800;margin-bottom:2px;color:#8fd8f7}
 .wa-light .wa-sender{color:#0b846b}
 .wa-reply-box{border-left:3px solid #25d366;background:rgba(0,0,0,.18);border-radius:6px;padding:4px 7px;margin-bottom:5px;display:flex;flex-direction:column;gap:1px}
 .wa-light .wa-reply-box{background:#f0f2f5;border-left-color:#d6336c}
