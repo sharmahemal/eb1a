@@ -46,8 +46,17 @@ if (!empty($structured['@graph'])) {
         if (in_array($type, ['Article', 'BlogPosting', 'NewsArticle'], true)) {
             $node['author'] = ['@type' => 'Organization', 'name' => 'EB1A.io Team', 'url' => seo_absolute('/who-we-are/about-us')];
             $node['image'] = $ogImage;
-            if (!empty($node['datePublished'])) $node['dateModified'] = $params['item']['updated'] ?? $node['datePublished'];
+            if (!empty($node['datePublished'])) $node['dateModified'] = !empty($params['item']['updated']) ? date('Y-m-d', strtotime($params['item']['updated'])) : $node['datePublished'];
         }
+    }
+    unset($node);
+}
+/* Say what each service is and where it applies. */
+if ($page === 'service' && !empty($structured['@graph'])) {
+    foreach ($structured['@graph'] as &$node) {
+        if (($node['@type'] ?? '') !== 'Service') continue;
+        $node['serviceType'] = visa_name($params['item']['title']);
+        $node['areaServed'] = ['@type' => 'Country', 'name' => $params['item']['slug'] === 'uk-global-talent-visa' ? 'United Kingdom' : 'United States'];
     }
     unset($node);
 }
@@ -58,6 +67,7 @@ if ($page === 'blog-post' && ($params['item']['author'] ?? 'EB1A Team') !== 'EB1
         '@type' => 'BlogPosting', '@id' => $canonical . '#article', 'url' => $canonical,
         'headline' => $item['title'], 'description' => $pageDesc, 'image' => $ogImage,
         'datePublished' => date('Y-m-d', strtotime($item['date'])),
+        'dateModified' => date('Y-m-d', strtotime($item['updated'] ?? $item['date'])),
         'author' => ['@type' => 'Person', 'name' => $item['author']],
         'publisher' => ['@type' => 'Organization', 'name' => SITE_BRAND],
     ];
