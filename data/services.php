@@ -69,7 +69,7 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'tagline'  => 'Elite visa for extraordinary talent holders',
         'headline' => 'More than a Visa – A Smart Strategy to Stay, Work, and Build Your Case for the Future',
         'intro'    => "The O-1A visa is a nonimmigrant U.S. work visa for individuals with extraordinary ability in the sciences, education, business, or athletics who have demonstrated sustained national or international recognition in their field.\n\nUnlike immigrant categories such as EB-1A, the O-1A is temporary and requires a U.S. employer, agent, or sponsor to file the petition on the applicant’s behalf, although the evidentiary standards are similar.\n\nApplicants generally must show either receipt of a major internationally recognized award or meet at least three regulatory criteria, such as original contributions of significance, scholarly publications, critical roles for distinguished organizations, high salary, judging the work of others, or published material about their achievements. The visa is commonly used by researchers, startup founders, executives, engineers, and other highly accomplished professionals seeking to work in the United States on specific projects or employment engagements.",
-        'highlights' => ['Upto 3 Years Initial', 'Unlimited Extensions', 'Multiple Employers', 'O-1B Artists Available'],
+        'highlights' => ['Up to 3 Years Initial', 'Unlimited Extensions', 'Multiple Employers', 'O-1B Artists Available'],
         'items_title' => 'The O-1A [Criteria]',
         'items_intro' => 'Meet at least three of these criteria, or show a major internationally recognized award.',
         'items' => [
@@ -140,7 +140,7 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'tagline'  => 'Stay, work and build toward your green card',
         'headline' => 'A strong O-1A record often helps build toward EB-1A',
         'intro'    => "The O-1A keeps you in the US legally and lets you work, while you build your case for the future. It requires an employer or agent to sponsor you, and applicants generally must meet at least three regulatory criteria, such as original contributions of significance, scholarly publications, critical roles for distinguished organizations, high salary, judging the work of others, or published material about their achievements.\n\nThe most expensive error is filing O-1A as a stepping stone to EB-1A and then building evidence shaped by the O-1A standard, which is lower. If EB-1A is the destination, plan for the EB-1A blueprint from day one, even if your first filing is O-1A.\n\nWe help you build an O-1A profile that gets you working in the US now, with evidence strong enough to carry into a green card petition later.",
-        'highlights' => ['Upto 3 Years Initial', 'Unlimited Extensions', 'Multiple Employers', 'Evidence That Grows Into EB-1A'],
+        'highlights' => ['Up to 3 Years Initial', 'Unlimited Extensions', 'Multiple Employers', 'Evidence That Grows Into EB-1A'],
         'items_title' => 'How We [Build Your O-1A Profile]',
         'items_intro' => 'Evidence built to the higher bar from the start.',
         'items' => [
