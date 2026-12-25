@@ -2,6 +2,11 @@
 Options -Indexes
 DirectoryIndex index.php
 
+# Keep notes, logs, database dumps and archives private.
+<FilesMatch "(?i)(\.(md|log|sql|bak|zip)$|^error_log$)">
+    Require all denied
+</FilesMatch>
+
 <IfModule mod_rewrite.c>
     RewriteEngine On
     # Normalize production URLs before routing, including static files.
