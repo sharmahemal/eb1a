@@ -5,7 +5,7 @@
     <div class="footer-about">
       <a class="brand brand-light" href="<?= url('home') ?>">
         <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
-        <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
+        <span class="brand-text"><strong>EB1A.io</strong><small>Immigration Strategy for Global Talent</small></span>
       </a>
       <p>We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
       <div class="socials">
@@ -53,7 +53,7 @@
 
   <div class="footer-bottom">
     <div class="container">
-      <span>© <?= date('Y') ?> <?= e(SITE_NAME) ?>. All rights reserved.</span>
+      <span>© <?= date('Y') ?> <?= e(SITE_BRAND) ?>. All rights reserved.</span>
       <nav class="policy-links" aria-label="Legal and privacy">
         <a href="<?= e(url('privacy-policy')) ?>"<?= $page === 'privacy-policy' ? ' aria-current="page"' : '' ?>>Privacy Policy</a>
         <a href="<?= e(url('terms-of-use')) ?>"<?= $page === 'terms-of-use' ? ' aria-current="page"' : '' ?>>Terms of Use</a>

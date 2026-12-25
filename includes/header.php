@@ -56,9 +56,9 @@ require __DIR__ . '/seo.php';
 <?php if ($page === 'home'): ?><div class="home-nav-overlay"><?php endif; ?>
 <header class="site-header<?= $page === 'home' ? ' home-header' : '' ?>">
   <div class="container nav-wrap">
-    <a class="brand" href="<?= url('home') ?>" aria-label="<?= e(SITE_NAME) ?> home">
+    <a class="brand" href="<?= url('home') ?>" aria-label="<?= e(SITE_BRAND) ?> home">
       <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
-      <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
+      <span class="brand-text"><strong>EB1A.io</strong><small>Immigration Strategy for Global Talent</small></span>
     </a>
 
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><?= icon('menu') ?></button>
