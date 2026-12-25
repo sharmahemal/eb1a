@@ -14,7 +14,7 @@ $related = array_slice(array_merge($sameCategory, array_filter($rotated, fn($x) 
     <article class="post-content">
       <div class="post-meta big"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span><?= icon('users') ?> <?php if ($p['author'] === 'EB1A Team'): ?><a href="<?= url('about-us') ?>">EB1A.io Team</a><?php else: ?><?= e($p['author']) ?><?php endif; ?></span><?php if (!empty($p['updated'])): ?><span><?= icon('calendar') ?> Updated <?= e(date('F j, Y', strtotime($p['updated']))) ?></span><?php endif; ?><span class="tag"><?= e($p['category']) ?></span></div>
       <img class="post-hero-img" src="<?= img($p['image']) ?>" alt="<?= e($p['title']) ?>" <?= img_size($p['image']) ?>>
-      <div class="prose"><?= str_replace('href="/', 'href="' . base_url() . '/', $p['content']) ?></div>
+      <div class="prose"><?= after_second_section(str_replace('href="/', 'href="' . base_url() . '/', $p['content']), booking_box($p)) ?></div>
       <?php if (!empty($p['sources'])): ?>
       <div class="prose">
         <h2 class="post-h">Sources</h2>

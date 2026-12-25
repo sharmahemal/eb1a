@@ -27,6 +27,7 @@ if (count($related) < 4) {
           <?php foreach ($s['highlights'] as $h): ?><li><?= icon('check') ?><?= e($h) ?></li><?php endforeach; ?>
         </ul>
         <?= btn_book('Book a Consultation', 'btn-block') ?>
+        <?= whatsapp_link('btn-block') ?>
       </div>
     </aside>
   </div>

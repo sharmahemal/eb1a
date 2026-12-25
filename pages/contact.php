@@ -65,7 +65,7 @@ page_hero('Contact Us', 'Get in touch — we would love to hear about your goals
     <div class="contact-card">
       <span class="service-ico"><?= icon('calendar') ?></span>
       <h2 class="card-title">Book a Call</h2>
-      <p><a href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Free 30-minute session</a></p>
+      <p><a href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Free 30-minute session</a></p>
     </div>
   </div>
 </section>
@@ -90,7 +90,7 @@ page_hero('Contact Us', 'Get in touch — we would love to hear about your goals
 
     <form class="contact-form" method="post" action="<?= url('contact') ?>#form">
       <?php if ($sent): ?>
-        <div class="alert success">Thank you! Your message has been sent. We’ll get back to you shortly.</div>
+        <div class="alert success" data-form-sent>Thank you! Your message has been sent. We’ll get back to you shortly.</div>
       <?php endif; ?>
       <?php if ($errors): ?>
         <div class="alert error"><?php foreach ($errors as $er) echo '<div>' . e($er) . '</div>'; ?></div>
@@ -115,6 +115,7 @@ page_hero('Contact Us', 'Get in touch — we would love to hear about your goals
       <label>Message *<textarea name="message" rows="5" required maxlength="3000" placeholder="Tell us a little about your background and goals"><?= e($old['message']) ?></textarea></label>
       <small>We use your details to respond to your message. Read our <a href="<?= e(url('privacy-policy')) ?>" target="_blank" rel="noopener"><u>Privacy Policy</u> (opens in a new tab)</a>.</small>
       <button type="submit" class="btn btn-grad btn-block">Send Message</button>
+      <?= whatsapp_link('btn-block') ?>
     </form>
   </div>
 </section>

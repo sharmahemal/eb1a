@@ -29,7 +29,12 @@ function section_head(string $eyebrow, string $title, string $text = '', bool $c
 
 function btn_book(string $label = 'Book a Consultation', string $extra = ''): string
 {
-    return '<a class="btn btn-grad btn-arrow ' . e($extra) . '" href="' . e(BOOKING_URL) . '" target="_blank" rel="noopener">' . e($label) . '<span class="btn-circle">' . icon('arrow-ur') . '</span></a>';
+    return '<a class="btn btn-grad btn-arrow ' . e($extra) . '" href="' . e(booking_url()) . '" target="_blank" rel="noopener">' . e($label) . '<span class="btn-circle">' . icon('arrow-ur') . '</span></a>';
+}
+
+function whatsapp_link(string $extra = ''): string
+{
+    return '<a class="btn btn-outline wa-link ' . e($extra) . '" href="' . e(WHATSAPP_URL) . '" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>';
 }
 
 function cta_band(): void
@@ -41,7 +46,7 @@ function cta_band(): void
         <p>Contact us today and book your free 30-minute session to explore how our solutions can support your needs.</p>
       </div>
       <div class="cta-actions">
-        <a class="btn btn-light btn-arrow" href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a Call<span class="btn-circle"><?= icon('arrow-ur') ?></span></a>
+        <a class="btn btn-light btn-arrow" href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a Call<span class="btn-circle"><?= icon('arrow-ur') ?></span></a>
         <a class="btn btn-outline-light" href="<?= url('contact') ?>">Contact Us</a>
       </div>
     </div>

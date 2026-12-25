@@ -42,7 +42,7 @@
       <ul class="footer-contact">
         <li><?= icon('pin') ?> <?= e(CONTACT_ADDRESS) ?></li>
         <li><?= icon('mail') ?> <a href="mailto:<?= e(CONTACT_EMAIL) ?>"><?= e(CONTACT_EMAIL) ?></a></li>
-        <li><?= icon('calendar') ?> <a href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a free 30-minute call</a></li>
+        <li><?= icon('calendar') ?> <a href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a free 30-minute call</a></li>
       </ul>
     </div>
   </div>

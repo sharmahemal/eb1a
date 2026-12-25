@@ -118,6 +118,11 @@
     window.gtag('event', a.href.indexOf('wa.me') > -1 ? 'whatsapp_click' : 'book_call_click', { page_path: location.pathname });
   });
 
+  // Count a message only when the server confirms it was sent.
+  if (document.querySelector('[data-form-sent]') && typeof window.gtag === 'function') {
+    window.gtag('event', 'generate_lead', { page_path: location.pathname });
+  }
+
   // Back to top (works on desktop and mobile; header is sticky so #top alone does nothing)
   document.querySelectorAll('.to-top').forEach(function (a) {
     a.addEventListener('click', function (e) {

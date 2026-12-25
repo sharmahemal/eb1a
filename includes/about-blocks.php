@@ -86,7 +86,7 @@ function why_block(): void
           <li><?= icon('check') ?>Plan for the EB1A blueprint from day one</li>
           <li><?= icon('check') ?>Build evidence that satisfies the higher bar from the start</li>
         </ul>
-        <div class="btn-row"><a class="btn btn-light btn-arrow" href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a Free Assessment<span class="btn-circle"><?= icon('arrow-ur') ?></span></a></div>
+        <div class="btn-row"><a class="btn btn-light btn-arrow" href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a Free Assessment<span class="btn-circle"><?= icon('arrow-ur') ?></span></a></div>
       </div>
       <div class="split-media">
         <img src="<?= img('hero-1.jpg') ?>" <?= img_size('hero-1.jpg') ?> alt="Engineer planning system architecture on a whiteboard" loading="lazy" class="rounded-img">

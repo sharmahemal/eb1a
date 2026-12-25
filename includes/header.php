@@ -51,7 +51,7 @@ require __DIR__ . '/seo.php';
 <div class="topbar">
   <div class="container">
     Free 30-minute profile assessment — find out which visa path fits you.
-    <a href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a call →</a>
+    <a href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a call →</a>
   </div>
 </div>
 
@@ -100,7 +100,7 @@ require __DIR__ . '/seo.php';
 
         <li><a href="<?= url('contact') ?>" class="<?= is_active('contact') ? 'active' : '' ?>">Contact Us</a></li>
       </ul>
-      <a class="btn btn-grad nav-cta" href="<?= e(BOOKING_URL) ?>" target="_blank" rel="noopener">Book a Consultation</a>
+      <a class="btn btn-grad nav-cta" href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a Consultation</a>
     </nav>
   </div>
 </header>

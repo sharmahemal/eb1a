@@ -111,6 +111,37 @@ function paras(string $text): string
 /** Visa names in headings are written EB-1A, EB-2 NIW and O-1A. */
 function visa_name(string $s): string { return str_replace(['EB1A ', 'EB2 NIW', 'O1A '], ['EB-1A ', 'EB-2 NIW', 'O-1A '], $s); }
 
+/** Booking link that records which page it was clicked on. No personal details. */
+function booking_url(): string
+{
+    global $path, $page;
+    $name = ($page ?? '') === '404' ? 'not-found' : (($path ?? '') === '' ? 'home' : basename($path));
+    return BOOKING_URL . '?utm_source=website&utm_medium=cta&utm_campaign=' . rawurlencode($name);
+}
+
+/** One short booking prompt after the second section of a blog post, matched to its topic. */
+function booking_box(array $p): string
+{
+    $slug = $p['slug'];
+    $asks = ['judging' => 'Not sure your judging work counts?', 'salary' => 'Not sure your pay meets the high salary test?',
+        'critical-role' => 'Not sure your role counts as critical?', 'membership' => 'Not sure your memberships count?',
+        'published-material' => 'Not sure your media coverage counts?', 'citations' => 'Not sure your citations are enough?',
+        'visa-bulletin' => 'Not sure what the latest dates mean for you?', 'uk-' => 'Not sure you fit the UK Global Talent route?',
+        'o1a' => 'Not sure you are ready for O-1A?', 'niw' => 'Not sure your work fits EB-2 NIW?', 'h1b' => 'Weighing options beyond H-1B?'];
+    $ask = 'Not sure which path fits your work?';
+    foreach ($asks as $key => $text) if (strpos($slug, $key) !== false) { $ask = $text; break; }
+    return '<div class="post-cta post-cta-inline"><div><strong>' . e($ask) . '</strong><p>Book a free 30-minute call.</p></div>' . btn_book('Book a Call') . '</div>';
+}
+
+/** Put $box before the third H2, so it follows the second section. */
+function after_second_section(string $html, string $box): string
+{
+    if (preg_match_all('/<h2[\s>]/', $html, $m, PREG_OFFSET_CAPTURE) && isset($m[0][2])) {
+        return substr_replace($html, $box, $m[0][2][1], 0);
+    }
+    return $html;
+}
+
 function str_contains_text(string $haystack, string $needle): bool { return strpos($haystack, $needle) !== false; }
 
 function is_active(string $key): bool
