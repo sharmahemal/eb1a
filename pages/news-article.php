@@ -15,11 +15,13 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
     <article class="post-content">
       <div class="post-meta big">
         <span><?= icon('calendar') ?> <?= e($pr['date']) ?></span>
+        <?php if (!empty($pr['updated'])): ?><span><?= icon('calendar') ?> Updated <?= e(date('F j, Y', strtotime($pr['updated']))) ?></span><?php endif; ?>
         <span class="tag"><?= e($pr['category']) ?></span>
       </div>
       <img class="post-hero-img" src="<?= img($pr['image']) ?>" alt="<?= e($pr['title']) ?>" <?= img_size($pr['image']) ?>>
       <?php // Articles that only use H3 get H2 tags (styled as before) so levels do not skip. ?>
-      <div class="prose"><?= str_contains($pr['content'], '<h2') ? $pr['content'] : str_replace(['<h3>', '</h3>'], ['<h2 class="sub">', '</h2>'], $pr['content']) ?></div>
+      <?php $body = str_replace('href="/', 'href="' . base_url() . '/', $pr['content']); ?>
+      <div class="prose"><?= str_contains($body, '<h2') ? $body : str_replace(['<h3>', '</h3>'], ['<h2 class="sub">', '</h2>'], $body) ?></div>
       <div class="post-cta">
         <div>
           <strong>Want to see how these changes affect your case?</strong>
