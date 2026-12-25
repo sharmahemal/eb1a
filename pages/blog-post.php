@@ -12,7 +12,7 @@ $related = array_slice(array_merge($sameCategory, array_filter($rotated, fn($x) 
 <section class="section">
   <div class="container post-layout">
     <article class="post-content">
-      <div class="post-meta big"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span><?= icon('users') ?> <a href="<?= url('about-us') ?>">EB1A.io Team</a></span><?php if (!empty($p['updated'])): ?><span><?= icon('calendar') ?> Updated <?= e(date('F j, Y', strtotime($p['updated']))) ?></span><?php endif; ?><span class="tag"><?= e($p['category']) ?></span></div>
+      <div class="post-meta big"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span><?= icon('users') ?> <?php if ($p['author'] === 'EB1A Team'): ?><a href="<?= url('about-us') ?>">EB1A.io Team</a><?php else: ?><?= e($p['author']) ?><?php endif; ?></span><?php if (!empty($p['updated'])): ?><span><?= icon('calendar') ?> Updated <?= e(date('F j, Y', strtotime($p['updated']))) ?></span><?php endif; ?><span class="tag"><?= e($p['category']) ?></span></div>
       <img class="post-hero-img" src="<?= img($p['image']) ?>" alt="<?= e($p['title']) ?>" <?= img_size($p['image']) ?>>
       <div class="prose"><?= $p['content'] ?></div>
       <?php if (!empty($p['sources'])): ?>
@@ -28,7 +28,7 @@ $related = array_slice(array_merge($sameCategory, array_filter($rotated, fn($x) 
           : (str_starts_with($topic, 'o1a') || str_contains_text($topic, 'o1a') ? 'o1a-visa'
           : (str_contains_text($topic, 'niw') && !str_starts_with($topic, 'eb1a') ? 'eb2-niw-green-card'
           : (str_contains_text($topic, 'eb1a') && str_contains_text($topic, 'criterion') ? 'eb1a-profile-building' : 'eb1a-green-card')));
-      $service = find_by_slug($SERVICES, $serviceSlug);
+      $service = find_by_slug($SERVICES, $p['service'] ?? $serviceSlug);
       ?>
       <p class="prose related-reading">How we help: <a href="<?= service_url($service) ?>"><?= e($service['title']) ?></a></p>
       <div class="post-cta">

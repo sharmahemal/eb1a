@@ -11,7 +11,7 @@ require __DIR__ . '/includes/partials.php';
 require __DIR__ . '/includes/about-blocks.php';
 
 $SERVICES     = require __DIR__ . '/data/services.php';
-$POSTS        = require __DIR__ . '/data/blog.php';
+$POSTS        = array_merge(require __DIR__ . '/data/blog-series.php', require __DIR__ . '/data/blog.php');
 $FAQS         = require __DIR__ . '/data/faqs.php';
 $TESTIMONIALS = require __DIR__ . '/data/testimonials.php';
 $NEWS_ARTICLES = require __DIR__ . '/data/news.php';

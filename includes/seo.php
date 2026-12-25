@@ -51,6 +51,17 @@ if (!empty($structured['@graph'])) {
     }
     unset($node);
 }
+/* Posts signed by a person carry their own article data. */
+if ($page === 'blog-post' && ($params['item']['author'] ?? 'EB1A Team') !== 'EB1A Team') {
+    $item = $params['item'];
+    $structured['@graph'][] = [
+        '@type' => 'BlogPosting', '@id' => $canonical . '#article', 'url' => $canonical,
+        'headline' => $item['title'], 'description' => $pageDesc, 'image' => $ogImage,
+        'datePublished' => date('Y-m-d', strtotime($item['date'])),
+        'author' => ['@type' => 'Person', 'name' => $item['author']],
+        'publisher' => ['@type' => 'Organization', 'name' => SITE_BRAND],
+    ];
+}
 $faqSchema = $page === 'faqs' ? $FAQS : ($page === 'home' ? array_slice($FAQS, 4, 5) : []);
 if ($faqSchema) {
     $structured = $structured ?: ['@context' => 'https://schema.org', '@graph' => []];
