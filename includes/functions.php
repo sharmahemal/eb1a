@@ -106,6 +106,9 @@ function paras(string $text): string
     return $out;
 }
 
+/** Visa names in headings are written EB-1A, EB-2 NIW and O-1A. */
+function visa_name(string $s): string { return str_replace(['EB1A ', 'EB2 NIW', 'O1A '], ['EB-1A ', 'EB-2 NIW', 'O-1A '], $s); }
+
 function str_contains_text(string $haystack, string $needle): bool { return strpos($haystack, $needle) !== false; }
 
 function is_active(string $key): bool

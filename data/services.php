@@ -6,7 +6,8 @@
  */
 return [
     [
-        'slug'     => 'eb1a-green-card',
+        'slug'     => 'eb1a-green-card',
+        'h1'       => 'EB-1A Green Card Requirements and Criteria',
         'banner'   => 'banner-flag.jpg',   // background of the page header
         'title'    => 'EB1A Green Card',
         'short'    => 'EB-1A',
@@ -21,21 +22,22 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'items_title' => 'The EB-1A [Criteria]',
         'items_intro' => 'Satisfy at least three of these ten criteria to show sustained national or international acclaim.',
         'items' => [
-            ['award',   'Awards for Excellence',    'Recognized with prestigious awards for outstanding achievements in my field.'],
-            ['users',   'Membership',               'Selected for elite memberships based on exceptional achievements.'],
-            ['news',    'Media Coverage',           'Featured in prominent media outlets for significant contributions to my field.'],
-            ['gavel',   'Judge of Others’ Work',    'Invited to judge or review work for prestigious institutions.'],
-            ['book',    'Scholarly Publications',   'Published original research in leading journals or other high-impact scholarly venues.'],
-            ['briefcase','Critical Roles',          'Held key roles in leading organizations, demonstrating expertise.'],
-            ['dollar',  'High Salary',              'Commanded a top-tier compensation package reflective of my exceptional ability.'],
-            ['bulb',    'Original Contributions',   'Made groundbreaking contributions to advance the field.'],
-            ['palette', 'Artistic Exhibitions',     'Showcased work in renowned galleries, theaters, or cultural venues.'],
-            ['chart',   'Commercial Success',       'Achieved notable commercial success, demonstrating widespread recognition in my field.'],
+            ['award',   'Awards for Excellence',    'Nationally or internationally recognized prizes or awards for excellence in your field. USCIS looks at what the award recognizes and how it is judged, not only its name.', 'eb1a-eligibility-and-criteria'],
+            ['users',   'Membership',               'Membership in associations that require outstanding achievement, as judged by recognized experts. Memberships open to anyone who pays a fee or meets a basic qualification do not count.', 'eb1a-membership-criterion'],
+            ['news',    'Media Coverage',           'Published material about you and your work in professional or major trade publications or other major media. It should identify the title, date and author.', 'eb1a-published-material-criterion'],
+            ['gavel',   'Judge of Others’ Work',    'Taking part, alone or on a panel, in judging the work of others in your field or a related one. Keep the invitation and proof that you completed the review.', 'eb1a-judging-criterion'],
+            ['book',    'Scholarly Publications',   'Scholarly articles you wrote in professional journals, major trade publications or other major media. Citations and the standing of the venue help show how the work was received.', 'eb1a-for-researchers'],
+            ['briefcase','Critical Roles',          'A leading or critical role for an organization with a distinguished reputation. A job title alone is not enough, so show what depended on your work.', 'eb1a-critical-role-criterion'],
+            ['dollar',  'High Salary',              'A salary or other pay that is high compared with others in your field. Compare it with reliable data for the same occupation and location.', 'eb1a-high-salary-criterion'],
+            ['bulb',    'Original Contributions',   'Original scientific, scholarly, artistic, athletic or business contributions of major significance. Evidence should show how the work affected the field, beyond your own employer.', 'eb1a-evidence-mistakes'],
+            ['palette', 'Artistic Exhibitions',     'Display of your work at artistic exhibitions or showcases. This criterion is written for artistic work.', 'eb1a-eligibility-and-criteria'],
+            ['chart',   'Commercial Success',       'Commercial success in the performing arts, shown by box office receipts or record, cassette, disk or video sales. It compares your results with others in the field.', 'eb1a-eligibility-and-criteria'],
         ],
         'faq_tag' => 'eb1a',
     ],
     [
-        'slug'     => 'eb2-niw-green-card',
+        'slug'     => 'eb2-niw-green-card',
+        'h1'       => 'EB-2 NIW Green Card Requirements and Criteria',
         'banner'   => 'banner-statue.jpg',   // background of the page header
         'title'    => 'EB2 NIW Green Card',
         'short'    => 'EB-2 NIW',
@@ -60,7 +62,8 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'faq_tag' => 'eb2-niw',
     ],
     [
-        'slug'     => 'o1a-visa',
+        'slug'     => 'o1a-visa',
+        'h1'       => 'O-1A Visa Requirements and Criteria',
         'banner'   => 'banner-building.jpg',   // background of the page header
         'title'    => 'O-1A Visa',
         'short'    => 'O-1A',
@@ -73,14 +76,14 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'items_title' => 'The O-1A [Criteria]',
         'items_intro' => 'Meet at least three of these criteria, or show a major internationally recognized award.',
         'items' => [
-            ['award',    'Awards for Excellence',  'Recognized with prestigious awards for outstanding achievements in my field.'],
-            ['users',    'Membership',             'Selected for elite memberships based on exceptional achievements.'],
-            ['news',     'Media Coverage',         'Featured in prominent media outlets for significant contributions to my field.'],
-            ['gavel',    'Judge of Others’ Work',  'Invited to judge or review work for prestigious institutions.'],
-            ['book',     'Scholarly Publications', 'Published original research in leading journals or other high-impact scholarly venues.'],
-            ['briefcase','Critical Roles',         'Held key roles in leading organizations, demonstrating expertise.'],
-            ['dollar',   'High Salary',            'Commanded a top-tier compensation package reflective of my exceptional ability.'],
-            ['bulb',     'Original Contributions', 'Made groundbreaking contributions to advance the field.'],
+            ['award',    'Awards for Excellence',  'Nationally or internationally recognized prizes or awards for excellence in your field. USCIS looks at what the award recognizes and how it is judged, not only its name.'],
+            ['users',    'Membership',             'Membership in associations that require outstanding achievement, as judged by recognized experts. Memberships open to anyone who pays a fee or meets a basic qualification do not count.'],
+            ['news',     'Media Coverage',         'Published material about you and your work in professional or major trade publications or other major media. It should identify the title, date and author.'],
+            ['gavel',    'Judge of Others’ Work',  'Taking part, alone or on a panel, in judging the work of others in your field or a related one. Keep the invitation and proof that you completed the review.'],
+            ['book',     'Scholarly Publications', 'Scholarly articles you wrote in professional journals, major trade publications or other major media. Citations and the standing of the venue help show how the work was received.'],
+            ['briefcase','Critical Roles',         'A leading or critical role for an organization with a distinguished reputation. A job title alone is not enough, so show what depended on your work.'],
+            ['dollar',   'High Salary',            'A salary or other pay that is high compared with others in your field. Compare it with reliable data for the same occupation and location.'],
+            ['bulb',     'Original Contributions', 'Original scientific, scholarly, artistic, athletic or business contributions of major significance. Evidence should show how the work affected the field, beyond your own employer.'],
         ],
         'faq_tag' => 'o1a',
     ],
@@ -106,7 +109,8 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'faq_tag' => 'career',
     ],
     [
-        'slug'     => 'eb1a-profile-building',
+        'slug'     => 'eb1a-profile-building',
+        'h1'       => 'EB-1A Profile Building Services',
         'banner'   => 'banner-flag.jpg',   // background of the page header
         'title'    => 'EB1A Profile Building',
         'short'    => 'EB-1A Profile',
@@ -131,7 +135,8 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'faq_tag' => 'profile',
     ],
     [
-        'slug'     => 'o1a-profile-building',
+        'slug'     => 'o1a-profile-building',
+        'h1'       => 'O-1A Profile Building Services',
         'banner'   => 'banner-building.jpg',   // background of the page header
         'title'    => 'O1A Profile Building',
         'short'    => 'O-1A Profile',
@@ -156,7 +161,8 @@ If you were born in India, plan for a wait: EB-1 India has a backlog, though a m
         'faq_tag' => 'o1a',
     ],
     [
-        'slug' => 'uk-global-talent-visa',
+        'slug' => 'uk-global-talent-visa',
+        'h1'   => 'UK Global Talent Visa Requirements',
         'banner' => 'hero-4.jpg',
         'title' => 'UK Global Talent Visa',
         'short' => 'UK Global Talent',

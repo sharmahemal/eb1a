@@ -2,7 +2,7 @@
 $s = $params['item'];
 $title = $s['title'];
 $description = $s['headline'] . ' — ' . $s['tagline'] . '.';
-page_hero($s['title'], $s['headline'], ['What We Do' => url('what-we-do'), $s['title'] => null], $s['banner'], $s['slug'] === 'eb1a-green-card' ? btn_book('Book a Consultation') : '');
+page_hero($s['h1'] ?? $s['title'], $s['headline'], ['What We Do' => url('what-we-do'), $s['title'] => null], $s['banner'], $s['slug'] === 'eb1a-green-card' ? btn_book('Book a Consultation') : '');
 
 $related = faqs_tagged($FAQS, $s['faq_tag'], 6);
 if (count($related) < 4) {
@@ -16,7 +16,7 @@ if (count($related) < 4) {
   <div class="container svc-intro">
     <div class="svc-intro-text">
       <span class="eyebrow"><?= e($s['tagline']) ?></span>
-      <h2><?= e($s['title']) ?></h2>
+      <h2><?= e(visa_name($s['title'])) ?></h2>
       <?= paras($s['intro']) ?>
     </div>
     <aside class="svc-aside">
@@ -36,12 +36,13 @@ if (count($related) < 4) {
   <div class="container">
     <?php section_head($s['short'], $s['items_title'], $s['items_intro']); ?>
     <div class="criteria-grid<?= count($s['items']) <= 3 ? ' three' : '' ?>">
-      <?php foreach ($s['items'] as $n => [$ic, $h, $p]): ?>
+      <?php foreach ($s['items'] as $n => $item): [$ic, $h, $p] = $item; $guide = isset($item[3]) ? find_by_slug($POSTS, $item[3]) : null; ?>
         <div class="criteria-card">
           <span class="c-num"><?= sprintf('%02d', $n + 1) ?></span>
           <span class="service-ico"><?= icon($ic) ?></span>
           <h3><?= e($h) ?></h3>
           <p><?= e($p) ?></p>
+          <?php if ($guide): ?><p><a href="<?= post_url($guide) ?>"><u>Read: <?= e($guide['title']) ?></u></a></p><?php endif; ?>
         </div>
       <?php endforeach; ?>
     </div>
