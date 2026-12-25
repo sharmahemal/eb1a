@@ -78,13 +78,15 @@ function img_size(string $file): string
     return $size ? $size[3] : '';
 }
 
-/** Keep meta descriptions short enough to show in search results. */
-function meta_trim(string $text, int $max = 155): string
+/** Keep meta descriptions short enough for search results, without trailing "…". */
+function meta_trim(string $text, int $max = 160): string
 {
-    if (mb_strlen($text) <= 160) return $text;
+    if (mb_strlen($text) <= $max) return $text;
     $cut = mb_substr($text, 0, $max);
-    if (preg_match('/^.{90,}[.!?](?= |$)/su', $cut, $m)) return $m[0];
-    return rtrim(preg_replace('/\s+\S*$/u', '', $cut), ' ,;:—-') . '…';
+    if (preg_match('/^.{50,}[.!?]["\x{201D}\x{2019}]?(?= |$)/su', $cut, $m)) return $m[0];
+    $cut = mb_substr($cut, 0, $max - 1);
+    if (preg_match('/^.{80,}(?=[,;:\x{2014}])/su', $cut, $m)) return rtrim($m[0]) . '.';
+    return rtrim(preg_replace('/\s+\S*$/u', '', $cut), ' ,;:—-') . '.';
 }
 
 function e(?string $s): string

@@ -5,6 +5,7 @@ $pageDesc  = $description ?? 'Expert guidance for EB1A, EB2 NIW and O-1A visas, 
 $coreMeta = require __DIR__ . '/../data/meta.php';
 if (isset($coreMeta[$path]) && $page !== '404') [$pageTitle, $pageDesc] = $coreMeta[$path];
 if ($page === 'blog-post') $pageTitle = (require __DIR__ . '/../data/seo-titles.php')[$params['item']['slug']] ?? $pageTitle;
+if (in_array($page, ['blog-post', 'news-article'], true)) $pageDesc = (require __DIR__ . '/../data/descriptions.php')[$params['item']['slug']] ?? $pageDesc;
 $pageDesc = meta_trim($pageDesc);
 require __DIR__ . '/seo.php';
 ?><!DOCTYPE html>
