@@ -137,9 +137,9 @@ function testimonials_block(array $items): void
   </section>
 <?php }
 
-function post_card(array $p): void
+function post_card(array $p, bool $hidden = false): void
 { ?>
-  <article class="post-card">
+  <article class="post-card" data-press-card<?= $hidden ? ' hidden' : '' ?>>
     <a href="<?= post_url($p) ?>" class="post-img"><img src="<?= img($p['image']) ?>" alt="<?= e($p['title']) ?>" <?= img_size($p['image']) ?> loading="lazy"></a>
     <div class="post-body">
       <div class="post-meta"><span><?= icon('calendar') ?> <?= e($p['date']) ?></span><span class="tag"><?= e($p['category']) ?></span></div>
