@@ -14,7 +14,6 @@ ksort($options['month']);
 ?>
 <section class="section" data-story-list>
   <div class="container">
-    <?= story_notice() ?>
     <form class="story-filters" onsubmit="return false">
       <?php foreach (['path' => 'Pathway', 'field' => 'Field', 'month' => 'Decision month'] as $key => $label): ?>
         <label><?= $label ?>
