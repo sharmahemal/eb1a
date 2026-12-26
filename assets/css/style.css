@@ -690,10 +690,6 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
 .prose .post-cta-inline{margin:1.6rem 0}.prose .post-cta-inline p{margin:0}.prose .post-cta-inline .btn{text-decoration:none}
 /* Case studies */
 .tag-fiction{background:#fdf0d5;color:#7a4b00}
-.story-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
-.story-filters label{display:flex;flex-direction:column;gap:.35rem;font-size:.82rem;font-weight:800;color:var(--muted)}
-.story-filters select{width:100%;padding:.7rem .8rem;border:1px solid var(--border);border-radius:10px;background:#fff;font:inherit;font-weight:600;color:var(--ink)}
-.story-count{margin:1.2rem 0;font-weight:700;color:var(--muted)}
 .story-card[hidden]{display:none}
 .story-single{max-width:460px;margin:0 auto;grid-template-columns:1fr}
 .story-focus{font-weight:800;color:var(--teal)}

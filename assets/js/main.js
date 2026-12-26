@@ -134,24 +134,6 @@
     watcher.observe(end);
   });
 
-  // Case studies: filter the cards by pathway, field, month and RFE.
-  document.querySelectorAll('[data-story-list]').forEach(function (sec) {
-    var selects = Array.prototype.slice.call(sec.querySelectorAll('[data-filter]'));
-    var cards = Array.prototype.slice.call(sec.querySelectorAll('.story-card'));
-    function apply() {
-      var shown = 0;
-      cards.forEach(function (card) {
-        var match = selects.every(function (s) { return !s.value || card.getAttribute('data-' + s.dataset.filter) === s.value; });
-        card.hidden = !match;
-        if (match) { card.classList.add('in'); shown++; }
-      });
-      sec.querySelector('[data-story-count]').textContent = shown;
-      sec.querySelector('[data-story-empty]').hidden = shown > 0;
-    }
-    selects.forEach(function (s) { s.addEventListener('change', apply); });
-    apply();   // browsers can restore earlier choices on Back
-  });
-
   // Measure booking and WhatsApp clicks in Google Analytics.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="calendly.com"], a[href*="wa.me"]');

@@ -11,7 +11,7 @@ $service = find_by_slug($SERVICES, story_service($s));
 <section class="section">
   <div class="container post-layout">
     <article class="post-content">
-      <div class="post-meta big"><span class="tag tag-fiction">Case tudy</span><span class="tag"><?= e($s['path']) ?></span><span class="tag"><?= e($s['status']) ?></span></div>
+      <div class="post-meta big"><span class="tag tag-fiction">Case Study</span><span class="tag"><?= e($s['path']) ?></span><span class="tag"><?= e($s['status']) ?></span></div>
       <p class="story-focus"><?= e($s['focus']) ?></p>
       <dl class="story-facts">
         <?php foreach ($s['facts'] as [$label, $value]): ?><div><dt><?= e(str_replace(['u.s.', ' / '], ['U.S.', ', '], ucfirst(mb_strtolower($label)))) ?></dt><dd><?= e($value) ?></dd></div><?php endforeach; ?>

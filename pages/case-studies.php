@@ -1,37 +1,14 @@
 <?php
 $title = 'Immigration and Career Case Studies';
-$description = 'Fictional, educational case studies of EB-1A, O-1A, EB-2 NIW, UK Global Talent and career cases, with filters by pathway, field, decision month and RFE.';
-page_hero($title, 'Fictional case studies for learning. Start with a decision you face and compare the records with your own career.', ['Resources' => url('resources'), 'Case Studies' => null], 'banner-building.jpg');
+$description = 'Fictional, educational case studies of EB-1A, O-1A, EB-2 NIW, UK Global Talent and career cases.';
+page_hero($title, 'Case studies for learning. Start with a decision you face and compare the records with your own career.', ['Resources' => url('resources'), 'Case Studies' => null], 'banner-building.jpg');
 $stories = $STORIES['stories'];
-$options = ['path' => [], 'field' => [], 'month' => []];
-foreach ($stories as $s) {
-    $options['path'][$s['path']] = $s['path'];
-    $options['field'][$s['field']] = $s['field'];
-    $options['month'][date('Y-m', story_date($s))] = date('F Y', story_date($s));
-}
-asort($options['field']);
-ksort($options['month']);
 ?>
-<section class="section" data-story-list>
+<section class="section">
   <div class="container">
-    <form class="story-filters" onsubmit="return false">
-      <?php foreach (['path' => 'Pathway', 'field' => 'Field', 'month' => 'Decision month'] as $key => $label): ?>
-        <label><?= $label ?>
-          <select data-filter="<?= $key ?>">
-            <option value="">All</option>
-            <?php foreach ($options[$key] as $value => $text): ?><option value="<?= e((string) $value) ?>"><?= e($text) ?></option><?php endforeach; ?>
-          </select>
-        </label>
-      <?php endforeach; ?>
-      <label>Request for Evidence
-        <select data-filter="rfe"><option value="">All</option><option value="yes">With an RFE</option><option value="no">Without an RFE</option></select>
-      </label>
-    </form>
-    <p class="story-count" aria-live="polite"><span data-story-count><?= count($stories) ?></span> case studies</p>
     <div class="posts-grid">
       <?php foreach ($stories as $s) story_card($s); ?>
     </div>
-    <p class="story-count" data-story-empty hidden>No case study matches these filters.</p>
   </div>
 </section>
 
