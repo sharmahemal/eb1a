@@ -71,7 +71,7 @@ if (count($related) < 4) {
 <?php if ($example): ?>
 <section class="section">
   <div class="container">
-    <?php section_head('Case Study', 'A Fictional [Example]', 'An invented story for learning. It is not a client result.'); ?>
+    <?php section_head('From Our Library', 'A Fictional [Case Study]', 'An invented story for learning. It is not a client result.'); ?>
     <div class="posts-grid story-single"><?php story_card($STORIES['stories'][$example - 1]); ?></div>
   </div>
 </section>

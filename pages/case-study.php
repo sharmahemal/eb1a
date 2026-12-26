@@ -1,8 +1,8 @@
 <?php
 $s = $params['item'];
-$title = $s['title'] . ' (Fictional Example)';
-$description = 'Fictional ' . $s['path'] . ' example: ' . $s['role'] . ', ' . $s['city'] . '. ' . $s['focus'] . '.';
-page_hero($s['title'], $s['role'] . ' • ' . $s['city'], ['Resources' => url('resources'), 'Case Studies' => url('case-studies'), 'Example' => null], 'banner-building.jpg');
+$title = $s['title'] . ' (Case Study)';
+$description = ' ' . $s['path'] . ' Case Study: ' . $s['role'] . ', ' . $s['city'] . '. ' . $s['focus'] . '.';
+page_hero($s['title'], $s['role'] . ' • ' . $s['city'], ['Resources' => url('resources'), 'Case Studies' => url('case-studies'), 'Case Study' => null], 'banner-building.jpg');
 $all = $STORIES['stories'];
 $at = array_search($s['slug'], array_column($all, 'slug'), true);
 $related = array_slice(array_values(array_filter(array_merge(array_slice($all, $at + 1), array_slice($all, 0, $at)), fn($x) => $x['path'] === $s['path'])), 0, 4);
@@ -11,7 +11,7 @@ $service = find_by_slug($SERVICES, story_service($s));
 <section class="section">
   <div class="container post-layout">
     <article class="post-content">
-      <div class="post-meta big"><span class="tag tag-fiction">Fictional example</span><span class="tag"><?= e($s['path']) ?></span><span class="tag"><?= e($s['status']) ?></span></div>
+      <div class="post-meta big"><span class="tag tag-fiction">Case tudy</span><span class="tag"><?= e($s['path']) ?></span><span class="tag"><?= e($s['status']) ?></span></div>
       <p class="story-focus"><?= e($s['focus']) ?></p>
       <dl class="story-facts">
         <?php foreach ($s['facts'] as [$label, $value]): ?><div><dt><?= e(str_replace(['u.s.', ' / '], ['U.S.', ', '], ucfirst(mb_strtolower($label)))) ?></dt><dd><?= e($value) ?></dd></div><?php endforeach; ?>
@@ -37,9 +37,9 @@ $service = find_by_slug($SERVICES, story_service($s));
     </article>
     <aside class="post-side">
       <div class="side-card">
-        <h3>More <?= e($s['path']) ?> Examples</h3>
+        <h3>More <?= e($s['path']) ?> Case Studies</h3>
         <?php foreach ($related as $o): ?>
-          <a class="side-post side-story" href="<?= story_url($o) ?>"><span><?= e($o['title']) ?><small>Fictional example • <?= e($o['role']) ?></small></span></a>
+          <a class="side-post side-story" href="<?= story_url($o) ?>"><span><?= e($o['title']) ?><small>Case Study • <?= e($o['role']) ?></small></span></a>
         <?php endforeach; ?>
         <p><a class="link-arrow" href="<?= url('case-studies') ?>">All case studies <?= icon('arrow') ?></a></p>
       </div>

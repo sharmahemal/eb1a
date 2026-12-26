@@ -22,8 +22,8 @@ $prTotal   = count($NEWS_ARTICLES);
     <a class="hub-card" href="<?= url('case-studies') ?>">
       <span class="service-ico"><?= icon('users') ?></span>
       <h2>Case Studies</h2>
-      <p><?= count($STORIES['stories']) ?> fictional case examples showing evidence, challenges and outcomes, for learning.</p>
-      <span class="link-arrow">Read the Examples <?= icon('arrow') ?></span>
+      <p><?= count($STORIES['stories']) ?> Case studies showing evidence, challenges and outcomes, for learning.</p>
+      <span class="link-arrow">Read the Case Studies <?= icon('arrow') ?></span>
     </a>
     <a class="hub-card" href="<?= url('faqs') ?>">
       <span class="service-ico"><?= icon('chat') ?></span>

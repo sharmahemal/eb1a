@@ -1,7 +1,7 @@
 <?php
 $title = 'Immigration and Career Case Studies';
-$description = 'Fictional, educational examples of EB-1A, O-1A, EB-2 NIW, UK Global Talent and career cases, with filters by pathway, field, decision month and RFE.';
-page_hero($title, 'Fictional examples for learning. Start with a decision you face and compare the records with your own career.', ['Resources' => url('resources'), 'Case Studies' => null], 'banner-building.jpg');
+$description = 'Fictional, educational case studies of EB-1A, O-1A, EB-2 NIW, UK Global Talent and career cases, with filters by pathway, field, decision month and RFE.';
+page_hero($title, 'Fictional case studies for learning. Start with a decision you face and compare the records with your own career.', ['Resources' => url('resources'), 'Case Studies' => null], 'banner-building.jpg');
 $stories = $STORIES['stories'];
 $options = ['path' => [], 'field' => [], 'month' => []];
 foreach ($stories as $s) {
@@ -27,17 +27,17 @@ ksort($options['month']);
         <select data-filter="rfe"><option value="">All</option><option value="yes">With an RFE</option><option value="no">Without an RFE</option></select>
       </label>
     </form>
-    <p class="story-count" aria-live="polite"><span data-story-count><?= count($stories) ?></span> examples</p>
+    <p class="story-count" aria-live="polite"><span data-story-count><?= count($stories) ?></span> case studies</p>
     <div class="posts-grid">
       <?php foreach ($stories as $s) story_card($s); ?>
     </div>
-    <p class="story-count" data-story-empty hidden>No example matches these filters.</p>
+    <p class="story-count" data-story-empty hidden>No case study matches these filters.</p>
   </div>
 </section>
 
 <section class="section tinted">
   <div class="container prose">
-    <h2>Request for Evidence examples (EB-1A)</h2>
+    <h2>Request for Evidence case studies (EB-1A)</h2>
     <ul>
       <?php foreach ($stories as $s): if ($s['path'] === 'EB-1A' && story_has_rfe($s)): ?>
         <li><a href="<?= story_url($s) ?>"><?= e($s['title']) ?></a></li>
@@ -51,7 +51,7 @@ ksort($options['month']);
       <li>Is the person well positioned to advance that endeavor?</li>
       <li>On balance, would the United States benefit from waiving the job offer and labor certification requirements?</li>
     </ol>
-    <p>UK examples distinguish digital technology endorsement from the separate visa decision. Career coaching outcomes are professional milestones only. Filing, response and decision dates are fictional and cannot predict processing times.</p>
+    <p>UK case studies distinguish digital technology endorsement from the separate visa decision. Career coaching outcomes are professional milestones only. Filing, response and decision dates are fictional and cannot predict processing times.</p>
     <h2>Further reading</h2>
     <ul>
       <?php foreach (array_combine(['EB-1A criteria: 8 CFR 204.5(h)', 'O-1A criteria: 8 CFR 214.2(o)', 'National Interest Waiver: Matter of Dhanasar', 'GOV.UK: Global Talent in digital technology', 'GOV.UK: endorsement evidence and recommendations'], $STORIES['references']) as $label => $link): ?>
