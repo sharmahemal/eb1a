@@ -111,6 +111,29 @@
     });
   });
 
+  // Blog: show the next cards as the reader nears the end of the list.
+  document.querySelectorAll('[data-scroll-load]').forEach(function (sec) {
+    var end = sec.querySelector('[data-scroll-end]');
+    var batch = parseInt(sec.dataset.batch || '9', 10);
+    if (!end) return;
+    function show(count) {
+      var hidden = Array.prototype.slice.call(sec.querySelectorAll('[data-press-card][hidden]'));
+      hidden.slice(0, count).forEach(function (card) {
+        card.hidden = false;
+        card.classList.add('in');
+      });
+      return hidden.length > count;
+    }
+    if (!('IntersectionObserver' in window)) { show(Infinity); return; }
+    var watcher = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      watcher.unobserve(end);
+      if (show(batch)) watcher.observe(end);   // checks again in case the end is still in view
+      else end.remove();
+    }, { rootMargin: '0px 0px 300px 0px' });
+    watcher.observe(end);
+  });
+
   // Measure booking and WhatsApp clicks in Google Analytics.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="calendly.com"], a[href*="wa.me"]');

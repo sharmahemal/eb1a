@@ -1,6 +1,6 @@
 <?php
 $title = '';
-$description = 'EB1A.io — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.';
+$description = 'EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.';
 $slides = [
     ['hero-global.jpg', 'EB-1A, EB-2 NIW and O-1A Strategy for Global Talent', 'From U.S. green cards and work visas to the UK Global Talent Visa and personalized career coaching, we help exceptional professionals take their next step.', null, 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT • CAREER COACHING'],
     ['hero-1.jpg', 'EB-1A Green Card for Extraordinary Ability', 'Simplify and speed up your self-petition journey — no job offer and no labor certification required.', $SERVICES[0]],

@@ -34,7 +34,7 @@ function btn_book(string $label = 'Book a Consultation', string $extra = ''): st
 
 function whatsapp_link(string $extra = ''): string
 {
-    return '<a class="btn btn-outline wa-link ' . e($extra) . '" href="' . e(WHATSAPP_URL) . '" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>';
+    return '<a class="btn btn-outline wa-link ' . e($extra) . '" href="' . e(whatsapp_url()) . '" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>';
 }
 
 function cta_band(): void

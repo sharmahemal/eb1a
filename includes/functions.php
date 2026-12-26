@@ -112,6 +112,15 @@ function paras(string $text): string
 function visa_name(string $s): string { return str_replace(['EB1A ', 'EB2 NIW', 'O1A '], ['EB-1A ', 'EB-2 NIW', 'O-1A '], $s); }
 
 /** Booking link that records which page it was clicked on. No personal details. */
+// WhatsApp chat that starts with a message naming the page the visitor is on.
+function whatsapp_url(): string
+{
+    global $path, $page;
+    $url = ($path ?? '') === '' ? url('home') : base_url() . '/' . $path;
+    $from = ($page ?? '') === '404' ? 'your website' : 'this page: ' . $url;
+    return WHATSAPP_URL . '?text=' . rawurlencode("Hello, I am contacting you from $from");
+}
+
 function booking_url(): string
 {
     global $path, $page;

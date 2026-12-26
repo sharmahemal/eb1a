@@ -5,7 +5,7 @@
     <div class="footer-about">
       <a class="brand brand-light" href="<?= url('home') ?>">
         <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
-        <span class="brand-text"><strong>EB1A.io</strong><small>Immigration Strategy for Global Talent</small></span>
+        <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
       </a>
       <p>We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
       <div class="socials">
@@ -53,7 +53,7 @@
 
   <div class="footer-bottom">
     <div class="container">
-      <span>© <?= date('Y') ?> <?= e(SITE_BRAND) ?>. All rights reserved.</span>
+      <span>© <?= date('Y') ?> <?= e(SITE_NAME) ?>. All rights reserved.</span>
       <nav class="policy-links" aria-label="Legal and privacy">
         <a href="<?= e(url('privacy-policy')) ?>"<?= $page === 'privacy-policy' ? ' aria-current="page"' : '' ?>>Privacy Policy</a>
         <a href="<?= e(url('terms-of-use')) ?>"<?= $page === 'terms-of-use' ? ' aria-current="page"' : '' ?>>Terms of Use</a>
@@ -64,7 +64,7 @@
   </div>
 </footer>
 
-<a class="whatsapp-float" href="<?= e(WHATSAPP_URL) ?>" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp at <?= e(WHATSAPP_NUMBER) ?>" title="Chat on WhatsApp: <?= e(WHATSAPP_NUMBER) ?>">
+<a class="whatsapp-float" href="<?= e(whatsapp_url()) ?>" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp at <?= e(WHATSAPP_NUMBER) ?>" title="Chat on WhatsApp: <?= e(WHATSAPP_NUMBER) ?>">
   <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.58-1.72a12.76 12.76 0 0 0 6.224 1.62h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.634-3.75-9.052A12.715 12.715 0 0 0 16.004 3.2Zm0 23.33h-.005a10.62 10.62 0 0 1-5.41-1.48l-.388-.23-3.905 1.024 1.043-3.806-.253-.402a10.58 10.58 0 0 1-1.622-5.636c0-5.862 4.77-10.632 10.634-10.632 2.84 0 5.51 1.107 7.516 3.116a10.562 10.562 0 0 1 3.112 7.52c0 5.862-4.77 10.626-10.622 10.626Zm5.83-7.96c-.32-.16-1.89-.932-2.184-1.04-.293-.107-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.253-.186.213-.373.24-.692.08-.32-.16-1.35-.498-2.572-1.586-.95-.847-1.592-1.894-1.778-2.214-.186-.32-.02-.493.14-.652.144-.143.32-.373.48-.56.16-.186.213-.32.32-.533.106-.213.053-.4-.027-.56-.08-.16-.72-1.732-.986-2.372-.26-.623-.523-.538-.72-.548l-.613-.01c-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.666 0 1.573 1.146 3.092 1.306 3.306.16.213 2.255 3.443 5.464 4.828.763.33 1.359.527 1.823.675.766.244 1.464.21 2.015.127.615-.092 1.89-.773 2.156-1.52.266-.746.266-1.386.186-1.52-.08-.133-.293-.213-.613-.373Z"/></svg>
 </a>
 

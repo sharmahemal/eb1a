@@ -26,7 +26,7 @@ define('PRETTY_URLS', true);
 /* Brand & contact details */
 define('SITE_NAME',    'EB1A');
 define('SITE_BRAND',   'EB1A.io');              // used in titles and search metadata
-define('SITE_TAGLINE', 'EB1A.io | Immigration Strategy for Global Talent');
+define('SITE_TAGLINE', 'EB1A Green Card Experts | Fast and Proven Approval Support');
 define('CONTACT_EMAIL', 'contact@eb1a.io');      // contact form messages are sent here
 define('CONTACT_ADDRESS', 'Dallas, Texas, USA');
 define('BOOKING_URL', 'https://calendly.com/contact-eb1a/30min');
