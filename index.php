@@ -110,7 +110,7 @@ if (isset($byPath[$path])) {
 $sectionOf = [
     'home' => 'home', 'what-we-do' => 'what-we-do', 'service' => 'what-we-do',
     'who-we-are' => 'who-we-are', 'about-us' => 'who-we-are', 'why-choose-us' => 'who-we-are',
-    'resources' => 'resources', 'blog' => 'resources', 'blog-post' => 'resources', 'faqs' => 'resources', 'news' => 'resources', 'news-article' => 'resources', 'case-studies' => 'case-studies', 'case-study' => 'case-studies',
+    'resources' => 'resources', 'blog' => 'resources', 'blog-post' => 'resources', 'faqs' => 'resources', 'news' => 'resources', 'news-article' => 'resources', 'case-studies' => 'resources', 'case-study' => 'resources',
     'contact' => 'contact',
 ];
 

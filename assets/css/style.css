@@ -703,7 +703,3 @@ a:hover .link-arrow .ico,.link-arrow:hover .ico{transform:translateX(4px)}
 .story-facts dd{margin:.15rem 0 0;font-weight:700}
 .side-story span{display:block}
 @media(max-width:560px){.story-facts{grid-template-columns:1fr}}
-/* Seven menu items: keep each on one line. */
-@media(min-width:1061px){.main-nav ul a{white-space:nowrap}}
-@media(min-width:1061px) and (max-width:1320px){.main-nav{gap:.8rem}.main-nav ul{gap:0}.main-nav ul a{padding-left:.5rem;padding-right:.5rem;font-size:.88rem}.main-nav .nav-cta{padding-left:1rem;padding-right:1rem;font-size:.84rem;white-space:nowrap}.brand-text small{letter-spacing:.06em;font-size:.6rem}}
-@media(min-width:1061px){.brand-text small{white-space:nowrap}.main-nav{gap:1rem}.main-nav ul{gap:0}.main-nav ul>li>a{padding-left:.6rem;padding-right:.6rem}}

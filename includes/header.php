@@ -94,12 +94,11 @@ require __DIR__ . '/seo.php';
           <div class="dropdown">
             <a href="<?= url('blog') ?>" class="drop-item"><span class="drop-ico"><?= icon('book') ?></span><span><strong>Blog</strong><small>Insights and strategies</small></span></a>
             <a href="<?= url('news') ?>" class="drop-item"><span class="drop-ico"><?= icon('news') ?></span><span><strong>News</strong><small>Policy briefings &amp; visa updates</small></span></a>
-            <a href="<?= url('case-studies') ?>" class="drop-item"><span class="drop-ico"><?= icon('users') ?></span><span><strong>Case Studies</strong><small>Fictional case examples</small></span></a>
+            <a href="<?= url('case-studies') ?>" class="drop-item"><span class="drop-ico"><?= icon('users') ?></span><span><strong>Case Studies</strong><small>Fictional case studies</small></span></a>
             <a href="<?= url('faqs') ?>" class="drop-item"><span class="drop-ico"><?= icon('chat') ?></span><span><strong>FAQs</strong><small>Answers to common questions</small></span></a>
           </div>
         </li>
 
-        <li><a href="<?= url('case-studies') ?>" class="<?= is_active('case-studies') ? 'active' : '' ?>">Case Studies</a></li>
         <li><a href="<?= url('contact') ?>" class="<?= is_active('contact') ? 'active' : '' ?>">Contact Us</a></li>
       </ul>
       <a class="btn btn-grad nav-cta" href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a Consultation</a>
