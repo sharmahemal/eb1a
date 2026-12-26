@@ -30,7 +30,7 @@ $related = array_slice(array_merge($sameCategory, array_filter($rotated, fn($x) 
           : (str_contains_text($topic, 'eb1a') && str_contains_text($topic, 'criterion') ? 'eb1a-profile-building' : 'eb1a-green-card')));
       $service = find_by_slug($SERVICES, $p['service'] ?? $serviceSlug);
       ?>
-      <p class="prose related-reading">How we help: <a href="<?= service_url($service) ?>"><?= e($service['title']) ?></a></p>
+      <p class="prose related-reading">How we help: <a href="<?= service_url($service) ?>"><?= e($service['title']) ?></a><?php if ($service['slug'] === 'o1a-visa'): $building = find_by_slug($SERVICES, 'o1a-profile-building'); ?> and <a href="<?= service_url($building) ?>"><?= e($building['title']) ?></a><?php endif; ?></p>
       <div class="post-cta">
         <div><strong>Not sure which path fits your profile?</strong><p>Book a free 30-minute profile assessment and we will map your evidence to the right one.</p></div>
         <?= btn_book('Book a Free Assessment') ?>
