@@ -1,6 +1,6 @@
 <?php
 $title = 'Resources';
-$description = 'EB1A blog articles, news, and frequently asked questions about EB-1A, EB-2 NIW and O-1A.';
+$description = 'EB1A blog articles, news, and frequently asked questions about U.S. and UK talent visas.';
 page_hero('Resources', 'Practical guidance, news, and answers to help you build a strong self-petition profile.', ['Resources' => null], 'banner-building.jpg');
 $prInitial = 6;
 $prTotal   = count($NEWS_ARTICLES);

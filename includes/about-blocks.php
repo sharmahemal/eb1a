@@ -14,7 +14,7 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
         <p class="lead">EB1A.io is a consulting firm in Dallas, Texas. We help professionals prepare for EB-1A, EB-2 NIW, O-1A and UK Global Talent applications. We review your profile, find the gaps in your evidence and build a plan to close them.</p>
         <p>We are not a law firm, and we do not give legal advice or represent you before immigration authorities. For legal advice, please work with a qualified immigration attorney.</p>
         <ul class="check-list">
-          <li><?= icon('check') ?>Expert guidance for EB1A, EB2 NIW, and O1A visas</li>
+          <li><?= icon('check') ?>Expert guidance for EB1A, EB2 NIW, O1A and UK Global Talent visas</li>
           <li><?= icon('check') ?>A clear plan based on your own evidence</li>
           <li><?= icon('check') ?>Personalized support for your unique immigration needs</li>
         </ul>
@@ -31,11 +31,11 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
       <div class="split-text">
         <span class="eyebrow">Who We Serve</span>
         <h2>Empowering top performers to <span class="accent">break limits and lead with impact.</span></h2>
-        <p class="lead">We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
+        <p class="lead">We specialize in guiding professionals through the EB1A, EB2 NIW, O1A and UK Global Talent visa processes, along with tailored career coaching.</p>
         <p>Every case starts with the evidence you already have. Our team is dedicated to providing personalized strategies to meet your unique goals.</p>
         <div class="mini-stats<?= $showUsServiceDetails ? ' detailed' : '' ?>">
           <?php if ($showUsServiceDetails): ?>
-          <div><strong>3</strong><span>US visa pathways (EB-1A, EB-2 NIW, O-1A)</span></div>
+          <div><strong>4</strong><span>Visa pathways (EB-1A, EB-2 NIW, O-1A, UK Global Talent)</span></div>
           <div><strong>5</strong><span>Service lines (3 US paths + UK Global Talent + Career Coaching)</span></div>
           <div><strong>30 min</strong><span>Free discovery call (eligibility only)</span></div>
           <?php else: ?>
@@ -52,7 +52,7 @@ function about_block(string $companyImage = 'logo-cloud.jpg', bool $showUsServic
 function why_block(): void
 {
     $reasons = [
-        ['shield',  'Expert Guidance',            'Expert guidance for EB1A, EB2 NIW, and O1A visas, with personalized strategies to meet your unique goals.'],
+        ['shield',  'Expert Guidance',            'Expert guidance for EB1A, EB2 NIW, O1A and UK Global Talent visas, with personalized strategies to meet your unique goals.'],
         ['award',   'Evidence-Led Planning',      'We map your work to the official criteria, show you where the gaps are and set the order to close them.'],
         ['users',   'Personalized Support',       'Personalized support for your unique immigration needs. Every question is patiently addressed with actionable feedback.'],
         ['target',  'Honest Profile Evaluation',  'We map your profile carefully against all 10 criteria, evaluate it honestly, and give you a practical roadmap.'],

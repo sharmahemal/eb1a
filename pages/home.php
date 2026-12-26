@@ -1,8 +1,8 @@
 <?php
 $title = '';
-$description = 'EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.';
+$description = 'EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW, O-1A and UK Global Talent visas, profile building and career coaching. Book a free 30-minute profile assessment.';
 $slides = [
-    ['hero-global.jpg', 'EB-1A, EB-2 NIW and O-1A Strategy for Global Talent', 'From U.S. green cards and work visas to the UK Global Talent Visa and personalized career coaching, we help exceptional professionals take their next step.', null, 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT • CAREER COACHING'],
+    ['hero-global.jpg', 'EB-1A, EB-2 NIW, O-1A and UK Global Talent Strategy', 'From U.S. green cards and work visas to the UK Global Talent Visa and personalized career coaching, we help exceptional professionals take their next step.', null, 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT • CAREER COACHING'],
     ['hero-1.jpg', 'EB-1A Green Card for Extraordinary Ability', 'Simplify and speed up your self-petition journey — no job offer and no labor certification required.', $SERVICES[0]],
     ['hero-2.jpg', 'EB-2 NIW Green Card – Your Launchpad', 'Your Launchpad to the Green Card – Easier Start, Stronger Finish. For experts whose work advances the national interest.', $SERVICES[1]],
     ['hero-3.jpg', 'O-1A Visa – More than a Visa', 'A smart strategy to stay, work, and build your case for the future, with unlimited extensions and multiple employers.', $SERVICES[2]],
@@ -25,7 +25,7 @@ $pathText = [
   <?php foreach ($slides as $i => [$bg, $h, $p, $svc]): ?>
     <div class="hero-slide<?= $i === 0 ? ' is-active' : '' ?>" <?= $i === 0 ? 'style' : 'data-bg' ?>="<?= $i === 0 ? "--hero-bg:url('" . img($bg) . "')" : img($bg) ?>">
       <div class="container hero-content">
-        <span class="hero-kicker"><?= e($slides[$i][4] ?? 'EB-1A • EB-2 NIW • O-1A') ?></span>
+        <span class="hero-kicker"><?= e($slides[$i][4] ?? 'EB-1A • EB-2 NIW • O-1A • UK GLOBAL TALENT') ?></span>
         <?php if ($i === 0): ?><h1><?= str_replace('O-1A', '<span style="white-space:nowrap">O-1A</span>', e($h)) ?></h1><p class="hero-slogan">Your Talent. Your Future. Global Opportunities.</p><?php else: ?><h2 class="h1"><?= e($h) ?></h2><?php endif; ?>
         <p><?= e($p) ?></p>
         <div class="hero-actions">

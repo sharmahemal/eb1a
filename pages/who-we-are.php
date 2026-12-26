@@ -1,6 +1,6 @@
 <?php
 $title = 'Who We Are';
-$description = 'Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW and O-1A guidance.';
+$description = 'Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW, O-1A and UK Global Talent guidance.';
 page_hero('Who We Are', 'An expert team dedicated to delivering exceptional value for your immigration journey.', ['Who We Are' => null], 'banner-flag.jpg');
 ?>
 <section class="section section-tight">

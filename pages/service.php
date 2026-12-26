@@ -66,7 +66,7 @@ if (count($related) < 4) {
 
 <?php $example = [
     'eb1a-green-card' => 1, 'eb2-niw-green-card' => 57, 'o1a-visa' => 31, 'uk-global-talent-visa' => 101,
-    'career-coaching' => 104, 'eb1a-profile-building' => 5, 'o1a-profile-building' => 33,
+    'career-coaching' => 104, 'eb1a-profile-building' => 5, 'o1a-profile-building' => 33, 'eb2-niw-profile-building' => 58,
 ][$s['slug']] ?? null; ?>
 <?php if ($example): ?>
 <section class="section">

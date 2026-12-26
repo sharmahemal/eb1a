@@ -25,7 +25,7 @@ $others = array_values(array_filter($NEWS_ARTICLES, fn($x) => $x['slug'] !== $pr
       <div class="post-cta">
         <div>
           <strong>Want to see how these changes affect your case?</strong>
-          <p>Book a free 30-minute assessment to review your EB-1A, EB-2 NIW, or O-1A options.</p>
+          <p>Book a free 30-minute assessment to review your EB-1A, EB-2 NIW, O-1A or UK Global Talent options.</p>
         </div>
         <?= btn_book('Book a Free Assessment') ?>
       </div>

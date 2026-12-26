@@ -210,10 +210,6 @@ function story_service(array $s): string
 {
     return ['EB-1A' => 'eb1a-green-card', 'O-1A' => 'o1a-visa', 'EB-2 NIW' => 'eb2-niw-green-card', 'UK Global Talent' => 'uk-global-talent-visa'][$s['path']] ?? 'career-coaching';
 }
-function story_notice(): string
-{
-    return '<p class="story-notice"><strong>These are fictional examples.</strong> All profiles, dates, approvals and milestones are invented for educational use. “We” shows how a team might work. They are not client results and not legal advice.</p>';
-}
 function story_card(array $s): void
 { ?>
   <article class="post-card story-card" data-path="<?= e($s['path']) ?>" data-field="<?= e($s['field']) ?>" data-month="<?= date('Y-m', story_date($s)) ?>" data-rfe="<?= story_has_rfe($s) ? 'yes' : 'no' ?>">

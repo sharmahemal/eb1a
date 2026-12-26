@@ -1,6 +1,6 @@
 <?php
 $title = 'About Us';
-$description = 'What EB1A.io does, what we do not do (legal advice) and how we work with clients on EB-1A, EB-2 NIW and O-1A cases.';
+$description = 'What EB1A.io does, what we do not do (legal advice) and how we work on EB-1A, EB-2 NIW, O-1A and UK Global Talent cases.';
 page_hero('About Us', 'Empowering top performers to break limits and lead with impact.', ['Who We Are' => url('who-we-are'), 'About Us' => null], 'banner-flag.jpg');
 about_block('company-grid.png', true);
 ?>

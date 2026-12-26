@@ -1,7 +1,7 @@
 <?php
 $pageTitle = isset($title) && $title !== '' ? $title . ' | ' . SITE_BRAND : SITE_TAGLINE;
 if (mb_strlen($pageTitle) > 60 && !empty($title)) $pageTitle = $title;   // Google cuts long titles
-$pageDesc  = $description ?? 'Expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching for professionals pursuing a U.S. green card.';
+$pageDesc  = $description ?? 'Expert guidance for EB1A, EB2 NIW, O-1A and UK Global Talent visas, profile building and career coaching for professionals.';
 $coreMeta = require __DIR__ . '/../data/meta.php';
 if (isset($coreMeta[$path]) && $page !== '404') [$pageTitle, $pageDesc] = $coreMeta[$path];
 if ($page === 'blog-post') $pageTitle = (require __DIR__ . '/../data/seo-titles.php')[$params['item']['slug']] ?? $pageTitle;
@@ -99,6 +99,7 @@ require __DIR__ . '/seo.php';
           </div>
         </li>
 
+        <li><a href="<?= url('case-studies') ?>" class="<?= is_active('case-studies') ? 'active' : '' ?>">Case Studies</a></li>
         <li><a href="<?= url('contact') ?>" class="<?= is_active('contact') ? 'active' : '' ?>">Contact Us</a></li>
       </ul>
       <a class="btn btn-grad nav-cta" href="<?= e(booking_url()) ?>" target="_blank" rel="noopener">Book a Consultation</a>

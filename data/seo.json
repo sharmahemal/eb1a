@@ -1,7 +1,7 @@
 {
   "": {
-    "title": "EB1A Green Card Experts | EB-1A, EB-2 NIW & O-1A Support",
-    "description": "EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.",
+    "title": "EB1A Green Card Experts | EB-1A, NIW, O-1A & UK Visa Support",
+    "description": "EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW, O-1A and UK Global Talent visas, profile building and career coaching. Book a free 30-minute profile assessment.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -41,7 +41,7 @@
           "@id": "/#webpage",
           "url": "/",
           "name": "EB-1A Green Card for Extraordinary Ability",
-          "description": "EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW and O-1A visas, profile building and career coaching. Book a free 30-minute profile assessment.",
+          "description": "EB1A Green Card Experts — expert guidance for EB1A, EB2 NIW, O-1A and UK Global Talent visas, profile building and career coaching. Book a free 30-minute profile assessment.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"
@@ -124,7 +124,7 @@
   },
   "who-we-are": {
     "title": "Who We Are | EB1A",
-    "description": "Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW and O-1A guidance.",
+    "description": "Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW, O-1A and UK Global Talent guidance.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -164,7 +164,7 @@
           "@id": "/who-we-are/#webpage",
           "url": "/who-we-are/",
           "name": "Who We Are",
-          "description": "Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW and O-1A guidance.",
+          "description": "Learn about the EB1A team and why professionals choose us for EB1A, EB2 NIW, O-1A and UK Global Talent guidance.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"
@@ -196,7 +196,7 @@
   },
   "resources": {
     "title": "Resources | EB1A",
-    "description": "EB1A blog articles, news, and frequently asked questions about EB-1A, EB-2 NIW and O-1A.",
+    "description": "EB1A blog articles, news, and frequently asked questions about U.S. and UK talent visas.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -236,7 +236,7 @@
           "@id": "/resources/#webpage",
           "url": "/resources/",
           "name": "Resources",
-          "description": "EB1A blog articles, news, and frequently asked questions about EB-1A, EB-2 NIW and O-1A.",
+          "description": "EB1A blog articles, news, and frequently asked questions about U.S. and UK talent visas.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"
@@ -14879,7 +14879,7 @@
   },
   "who-we-are/about-us": {
     "title": "About Us | EB1A",
-    "description": "10 years of experience in Green Card & Visa Immigration. Expert guidance for EB1A, EB2 NIW and O1A visas.",
+    "description": "10 years of experience in Green Card & Visa Immigration. Expert guidance for EB1A, EB2 NIW, O1A and UK Global Talent visas.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -14919,7 +14919,7 @@
           "@id": "/who-we-are/about-us/#webpage",
           "url": "/who-we-are/about-us/",
           "name": "About Us",
-          "description": "10 years of experience in Green Card & Visa Immigration. Expert guidance for EB1A, EB2 NIW and O1A visas.",
+          "description": "10 years of experience in Green Card & Visa Immigration. Expert guidance for EB1A, EB2 NIW, O1A and UK Global Talent visas.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"
@@ -14957,7 +14957,7 @@
   },
   "who-we-are/why-choose-us": {
     "title": "Why Choose Us | EB1A",
-    "description": "Expert guidance, a proven track record and personalized support for EB1A, EB2 NIW and O-1A petitions.",
+    "description": "Expert guidance, a proven track record and personalized support for EB1A, EB2 NIW, O-1A and UK Global Talent.",
     "type": "website",
     "structured": {
       "@context": "https://schema.org",
@@ -14997,7 +14997,7 @@
           "@id": "/who-we-are/why-choose-us/#webpage",
           "url": "/who-we-are/why-choose-us/",
           "name": "Why Choose Us",
-          "description": "Expert guidance, a proven track record and personalized support for EB1A, EB2 NIW and O-1A petitions.",
+          "description": "Expert guidance, a proven track record and personalized support for EB1A, EB2 NIW, O-1A and UK Global Talent.",
           "inLanguage": "en-US",
           "isPartOf": {
             "@id": "/#website"
@@ -15481,6 +15481,98 @@
           "name": "EB1A Profile Building",
           "description": "Engineers who start early and build consistently get the strongest cases — Build the evidence that wins an EB-1A.",
           "url": "/what-we-do/eb1a-profile-building/",
+          "provider": {
+            "@id": "/#organization"
+          }
+        }
+      ]
+    }
+  },
+
+  "what-we-do/eb2-niw-profile-building": {
+    "title": "EB-2 NIW Profile Building: Evidence Plan | EB1A.io",
+    "description": "Build an EB-2 NIW record: define your proposed endeavor, map evidence to the three Dhanasar questions and close gaps.",
+    "type": "website",
+    "structured": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "/#organization",
+          "name": "EB1A",
+          "alternateName": "EB1A Green Card Experts",
+          "url": "/",
+          "email": "contact@eb1a.io",
+          "telephone": "+1-925-789-8533",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dallas",
+            "addressRegion": "Texas",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/eb1a/",
+            "https://www.instagram.com/eb1a.greencard/",
+            "https://www.facebook.com/profile.php?id=61579544607264"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "/#website",
+          "name": "EB1A Green Card Experts",
+          "url": "/",
+          "publisher": {
+            "@id": "/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "/what-we-do/eb2-niw-profile-building/#webpage",
+          "url": "/what-we-do/eb2-niw-profile-building/",
+          "name": "EB2 NIW Profile Building",
+          "description": "Build an EB-2 NIW record: define your proposed endeavor, map evidence to the three Dhanasar questions and close gaps.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "/#website"
+          },
+          "breadcrumb": {
+            "@id": "/what-we-do/eb2-niw-profile-building/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "/what-we-do/eb2-niw-profile-building/#service"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "/what-we-do/eb2-niw-profile-building/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "What We Do",
+              "item": "/what-we-do/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "EB2 NIW Profile Building",
+              "item": "/what-we-do/eb2-niw-profile-building/"
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "/what-we-do/eb2-niw-profile-building/#service",
+          "name": "EB2 NIW Profile Building",
+          "description": "Build an EB-2 NIW record: define your proposed endeavor, map evidence to the three Dhanasar questions and close gaps.",
+          "url": "/what-we-do/eb2-niw-profile-building/",
           "provider": {
             "@id": "/#organization"
           }

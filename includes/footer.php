@@ -7,7 +7,7 @@
         <img src="<?= img('logo.png') ?>" alt="EB1A.io" width="52" height="52">
         <span class="brand-text"><strong>EB1A</strong><small>Green Card Experts</small></span>
       </a>
-      <p>We specialize in guiding professionals through the EB1A, EB2 NIW, and O1A visa processes, along with tailored career coaching.</p>
+      <p>We specialize in guiding professionals through the EB1A, EB2 NIW, O1A and UK Global Talent visa processes, along with tailored career coaching.</p>
       <div class="socials">
         <?php foreach ($SOCIAL as $name => $link): ?>
           <a href="<?= e($link) ?>" target="_blank" rel="noopener" aria-label="<?= e($name) ?>"><?= icon(strtolower($name)) ?></a>
@@ -32,6 +32,7 @@
         <li><a href="<?= url('why-choose-us') ?>">Why Choose Us</a></li>
         <li><a href="<?= url('blog') ?>">Blog</a></li>
         <li><a href="<?= url('news') ?>">News</a></li>
+        <li><a href="<?= url('case-studies') ?>">Case Studies</a></li>
         <li><a href="<?= url('faqs') ?>">FAQs</a></li>
         <li><a href="<?= url('contact') ?>">Contact Us</a></li>
       </ul>
