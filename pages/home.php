@@ -150,6 +150,18 @@ $pathText = [
   </div>
 </section>
 
+<section class="section home-compact-section">
+  <div class="container">
+    <div class="head-row">
+      <?php section_head('Examples', 'Fictional [Case Studies]', 'Invented examples that show how evidence is organised. They are not client results.', false); ?>
+      <a class="btn btn-outline" href="<?= url('case-studies') ?>">View All Case Studies</a>
+    </div>
+    <div class="posts-grid">
+      <?php foreach ([0, 31, 56] as $i) story_card($STORIES['stories'][$i]); ?>
+    </div>
+  </div>
+</section>
+
 <?php testimonials_block($TESTIMONIALS); ?>
 
 <section class="section blog-section home-compact-section">

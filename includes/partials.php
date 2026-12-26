@@ -197,3 +197,32 @@ function service_card(array $s): void
     <span class="link-arrow">Learn More <?= icon('arrow') ?></span>
   </a>
 <?php }
+
+/* ---- Case studies. Every one is a fictional example and must be shown as such. ---- */
+function story_url(array $s): string { return url('case-studies', $s['slug']); }
+function story_has_rfe(array $s): bool { return str_contains($s['status'], 'RFE'); }
+function story_date(array $s): int
+{
+    $range = explode(' to ', $s['facts'][3][1]);
+    return (int) strtotime(str_replace('Sept', 'Sep', end($range)));
+}
+function story_service(array $s): string
+{
+    return ['EB-1A' => 'eb1a-green-card', 'O-1A' => 'o1a-visa', 'EB-2 NIW' => 'eb2-niw-green-card', 'UK Global Talent' => 'uk-global-talent-visa'][$s['path']] ?? 'career-coaching';
+}
+function story_notice(): string
+{
+    return '<p class="story-notice"><strong>These are fictional examples.</strong> All profiles, dates, approvals and milestones are invented for educational use. “We” shows how a team might work. They are not client results and not legal advice.</p>';
+}
+function story_card(array $s): void
+{ ?>
+  <article class="post-card story-card" data-path="<?= e($s['path']) ?>" data-field="<?= e($s['field']) ?>" data-month="<?= date('Y-m', story_date($s)) ?>" data-rfe="<?= story_has_rfe($s) ? 'yes' : 'no' ?>">
+    <div class="post-body">
+      <div class="post-meta"><span class="tag tag-fiction">Fictional example</span><span class="tag"><?= e($s['path']) ?></span></div>
+      <h3><a href="<?= story_url($s) ?>"><?= e($s['title']) ?></a></h3>
+      <p><?= e($s['role']) ?> • <?= e($s['city']) ?></p>
+      <p><?= e($s['focus']) ?></p>
+      <a href="<?= story_url($s) ?>" class="link-arrow">Read the Example <?= icon('arrow') ?></a>
+    </div>
+  </article>
+<?php }

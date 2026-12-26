@@ -55,6 +55,7 @@ $ROUTES = [
     'resources'     => 'resources',
     'blog'          => 'resources/blog',
     'faqs'          => 'resources/faqs',
+    'case-studies' => 'resources/case-studies',
     'news' => 'resources/news',
     'privacy-policy' => 'privacy-policy',
     'terms-of-use' => 'terms-of-use',

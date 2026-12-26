@@ -64,6 +64,19 @@ if (count($related) < 4) {
 </section>
 <?php endif; ?>
 
+<?php $example = [
+    'eb1a-green-card' => 1, 'eb2-niw-green-card' => 57, 'o1a-visa' => 31, 'uk-global-talent-visa' => 101,
+    'career-coaching' => 104, 'eb1a-profile-building' => 5, 'o1a-profile-building' => 33,
+][$s['slug']] ?? null; ?>
+<?php if ($example): ?>
+<section class="section">
+  <div class="container">
+    <?php section_head('Case Study', 'A Fictional [Example]', 'An invented story for learning. It is not a client result.'); ?>
+    <div class="posts-grid story-single"><?php story_card($STORIES['stories'][$example - 1]); ?></div>
+  </div>
+</section>
+<?php endif; ?>
+
 <?php if ($related): ?>
 <section class="section">
   <div class="container faq-split">

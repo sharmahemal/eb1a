@@ -16,6 +16,7 @@ usort($POSTS, fn($a, $b) => strtotime($b['date']) <=> strtotime($a['date']));   
 $FAQS         = require __DIR__ . '/data/faqs.php';
 $TESTIMONIALS = require __DIR__ . '/data/testimonials.php';
 $NEWS_ARTICLES = require __DIR__ . '/data/news.php';
+$STORIES      = json_decode(file_get_contents(__DIR__ . '/data/case-studies.json'), true);   // fictional examples
 
 /* ---- Work out the requested path ---- */
 if (isset($_GET['route'])) {
@@ -92,11 +93,11 @@ $byPath = array_flip($ROUTES);
 if (isset($byPath[$path])) {
     $page = $byPath[$path];
 } else {
-    foreach (['what-we-do' => 'service', 'blog' => 'blog-post', 'news' => 'news-article'] as $parent => $tpl) {
+    foreach (['what-we-do' => 'service', 'blog' => 'blog-post', 'news' => 'news-article', 'case-studies' => 'case-study'] as $parent => $tpl) {
         $prefix = $ROUTES[$parent] . '/';
         if (str_starts_with($path, $prefix)) {
             $slug = substr($path, strlen($prefix));
-            $list = $parent === 'what-we-do' ? $SERVICES : ($parent === 'blog' ? $POSTS : $NEWS_ARTICLES);
+            $list = ['what-we-do' => $SERVICES, 'blog' => $POSTS, 'news' => $NEWS_ARTICLES, 'case-studies' => $STORIES['stories']][$parent];
             if ($item = find_by_slug($list, $slug)) {
                 $page = $tpl;
                 $params['item'] = $item;
@@ -109,7 +110,7 @@ if (isset($byPath[$path])) {
 $sectionOf = [
     'home' => 'home', 'what-we-do' => 'what-we-do', 'service' => 'what-we-do',
     'who-we-are' => 'who-we-are', 'about-us' => 'who-we-are', 'why-choose-us' => 'who-we-are',
-    'resources' => 'resources', 'blog' => 'resources', 'blog-post' => 'resources', 'faqs' => 'resources', 'news' => 'resources', 'news-article' => 'resources',
+    'resources' => 'resources', 'blog' => 'resources', 'blog-post' => 'resources', 'faqs' => 'resources', 'news' => 'resources', 'news-article' => 'resources', 'case-studies' => 'resources', 'case-study' => 'resources',
     'contact' => 'contact',
 ];
 
